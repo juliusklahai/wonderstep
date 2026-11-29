@@ -1,0 +1,33 @@
+{
+  "name": "wondersteps",
+  "version": "0.1.0",
+  "description": "WonderSteps: an offline-first learning adventure for early reading and maths",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "validate": "vitest run tests/content.test.ts"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.0",
+    "phaser": "^3.90.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "fake-indexeddb": "^6.2.8",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^2.1.9"
+  },
+  "private": true,
+  "type": "module"
+}

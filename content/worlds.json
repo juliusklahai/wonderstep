@@ -1,0 +1,82 @@
+[
+  {
+    "id": "alphabet",
+    "name": "Alphabet Kingdom",
+    "color": "#f6c945",
+    "icon": "crown",
+    "unlock": []
+  },
+  {
+    "id": "vowels",
+    "name": "Vowel Valley",
+    "color": "#8fd16a",
+    "icon": "flower",
+    "unlock": [
+      "letter.upper.a",
+      "letter.upper.e",
+      "letter.upper.i"
+    ]
+  },
+  {
+    "id": "phonics",
+    "name": "Phonics Forest",
+    "color": "#4caf6a",
+    "icon": "tree",
+    "unlock": [
+      "letter.sound.s",
+      "letter.sound.a"
+    ]
+  },
+  {
+    "id": "syllables",
+    "name": "Syllable Island",
+    "color": "#57c4c9",
+    "icon": "palm",
+    "unlock": [
+      "phonics.begin"
+    ]
+  },
+  {
+    "id": "words",
+    "name": "Word Village",
+    "color": "#f39a4a",
+    "icon": "house",
+    "unlock": [
+      "phonics.begin"
+    ]
+  },
+  {
+    "id": "spelling",
+    "name": "Spelling Castle",
+    "color": "#b48be0",
+    "icon": "castle",
+    "unlock": [
+      "phonics.blend.cvc"
+    ]
+  },
+  {
+    "id": "reading",
+    "name": "Reading Adventure",
+    "color": "#ef7b7b",
+    "icon": "book",
+    "unlock": [
+      "word.cvc"
+    ]
+  },
+  {
+    "id": "numbers",
+    "name": "Number Kingdom",
+    "color": "#5aa0e6",
+    "icon": "seven",
+    "unlock": []
+  },
+  {
+    "id": "maths",
+    "name": "Mathematics Mountain",
+    "color": "#7d8cf0",
+    "icon": "mountain",
+    "unlock": [
+      "count.5"
+    ]
+  }
+]

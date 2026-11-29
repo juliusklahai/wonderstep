@@ -1,0 +1,2369 @@
+[
+  {
+    "id": "ant",
+    "word": "ant",
+    "graphemes": [
+      "a",
+      "n",
+      "t"
+    ],
+    "phonemes": [
+      "a",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "ant"
+    ],
+    "category": "animal",
+    "level": 2,
+    "decodable": true,
+    "art": "ant"
+  },
+  {
+    "id": "apple",
+    "word": "apple",
+    "graphemes": [
+      "a",
+      "pp",
+      "le"
+    ],
+    "phonemes": [
+      "a",
+      "p",
+      "l"
+    ],
+    "syllables": [
+      "ap",
+      "ple"
+    ],
+    "category": "fruit",
+    "level": 2,
+    "decodable": false,
+    "art": "apple"
+  },
+  {
+    "id": "bag",
+    "word": "bag",
+    "graphemes": [
+      "b",
+      "a",
+      "g"
+    ],
+    "phonemes": [
+      "b",
+      "a",
+      "g"
+    ],
+    "syllables": [
+      "bag"
+    ],
+    "category": "school",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "bag"
+  },
+  {
+    "id": "ball",
+    "word": "ball",
+    "graphemes": [
+      "b",
+      "a",
+      "ll"
+    ],
+    "phonemes": [
+      "b",
+      "or",
+      "l"
+    ],
+    "syllables": [
+      "ball"
+    ],
+    "category": "toy",
+    "level": 2,
+    "decodable": false,
+    "art": "ball"
+  },
+  {
+    "id": "banana",
+    "word": "banana",
+    "graphemes": [
+      "b",
+      "a",
+      "n",
+      "a",
+      "n",
+      "a"
+    ],
+    "phonemes": [
+      "b",
+      "er",
+      "n",
+      "a",
+      "n",
+      "er"
+    ],
+    "syllables": [
+      "ba",
+      "na",
+      "na"
+    ],
+    "category": "fruit",
+    "level": 3,
+    "decodable": false,
+    "art": "banana"
+  },
+  {
+    "id": "bed",
+    "word": "bed",
+    "graphemes": [
+      "b",
+      "e",
+      "d"
+    ],
+    "phonemes": [
+      "b",
+      "e",
+      "d"
+    ],
+    "syllables": [
+      "bed"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "bed"
+  },
+  {
+    "id": "book",
+    "word": "book",
+    "graphemes": [
+      "b",
+      "oo",
+      "k"
+    ],
+    "phonemes": [
+      "b",
+      "oo",
+      "k"
+    ],
+    "syllables": [
+      "book"
+    ],
+    "category": "school",
+    "level": 2,
+    "decodable": true,
+    "art": "book"
+  },
+  {
+    "id": "box",
+    "word": "box",
+    "graphemes": [
+      "b",
+      "o",
+      "x"
+    ],
+    "phonemes": [
+      "b",
+      "o",
+      "ks"
+    ],
+    "syllables": [
+      "box"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "box"
+  },
+  {
+    "id": "broom",
+    "word": "broom",
+    "graphemes": [
+      "b",
+      "r",
+      "oo",
+      "m"
+    ],
+    "phonemes": [
+      "b",
+      "r",
+      "oo",
+      "m"
+    ],
+    "syllables": [
+      "broom"
+    ],
+    "category": "home",
+    "level": 3,
+    "decodable": true,
+    "art": "broom"
+  },
+  {
+    "id": "bucket",
+    "word": "bucket",
+    "graphemes": [
+      "b",
+      "u",
+      "ck",
+      "e",
+      "t"
+    ],
+    "phonemes": [
+      "b",
+      "u",
+      "k",
+      "e",
+      "t"
+    ],
+    "syllables": [
+      "buck",
+      "et"
+    ],
+    "category": "home",
+    "level": 3,
+    "decodable": true,
+    "art": "bucket"
+  },
+  {
+    "id": "bus",
+    "word": "bus",
+    "graphemes": [
+      "b",
+      "u",
+      "s"
+    ],
+    "phonemes": [
+      "b",
+      "u",
+      "s"
+    ],
+    "syllables": [
+      "bus"
+    ],
+    "category": "transport",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "bus"
+  },
+  {
+    "id": "butterfly",
+    "word": "butterfly",
+    "graphemes": [
+      "b",
+      "u",
+      "tt",
+      "er",
+      "f",
+      "l",
+      "y"
+    ],
+    "phonemes": [
+      "b",
+      "u",
+      "t",
+      "er",
+      "f",
+      "l",
+      "igh"
+    ],
+    "syllables": [
+      "but",
+      "ter",
+      "fly"
+    ],
+    "category": "animal",
+    "level": 4,
+    "decodable": false,
+    "art": "butterfly"
+  },
+  {
+    "id": "cap",
+    "word": "cap",
+    "graphemes": [
+      "c",
+      "a",
+      "p"
+    ],
+    "phonemes": [
+      "k",
+      "a",
+      "p"
+    ],
+    "syllables": [
+      "cap"
+    ],
+    "category": "clothing",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "cap"
+  },
+  {
+    "id": "car",
+    "word": "car",
+    "graphemes": [
+      "c",
+      "ar"
+    ],
+    "phonemes": [
+      "k",
+      "ar"
+    ],
+    "syllables": [
+      "car"
+    ],
+    "category": "transport",
+    "level": 2,
+    "decodable": true,
+    "art": "car"
+  },
+  {
+    "id": "carrot",
+    "word": "carrot",
+    "graphemes": [
+      "c",
+      "a",
+      "rr",
+      "o",
+      "t"
+    ],
+    "phonemes": [
+      "k",
+      "a",
+      "r",
+      "er",
+      "t"
+    ],
+    "syllables": [
+      "car",
+      "rot"
+    ],
+    "category": "vegetable",
+    "level": 3,
+    "decodable": false,
+    "art": "carrot"
+  },
+  {
+    "id": "cat",
+    "word": "cat",
+    "graphemes": [
+      "c",
+      "a",
+      "t"
+    ],
+    "phonemes": [
+      "k",
+      "a",
+      "t"
+    ],
+    "syllables": [
+      "cat"
+    ],
+    "category": "animal",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "cat"
+  },
+  {
+    "id": "caterpillar",
+    "word": "caterpillar",
+    "graphemes": [
+      "c",
+      "a",
+      "t",
+      "er",
+      "p",
+      "i",
+      "ll",
+      "ar"
+    ],
+    "phonemes": [
+      "k",
+      "a",
+      "t",
+      "er",
+      "p",
+      "i",
+      "l",
+      "er"
+    ],
+    "syllables": [
+      "cat",
+      "er",
+      "pil",
+      "lar"
+    ],
+    "category": "animal",
+    "level": 5,
+    "decodable": false,
+    "art": "caterpillar"
+  },
+  {
+    "id": "chair",
+    "word": "chair",
+    "graphemes": [
+      "ch",
+      "air"
+    ],
+    "phonemes": [
+      "ch",
+      "ai"
+    ],
+    "syllables": [
+      "chair"
+    ],
+    "category": "home",
+    "level": 3,
+    "decodable": false,
+    "art": "chair"
+  },
+  {
+    "id": "chick",
+    "word": "chick",
+    "graphemes": [
+      "ch",
+      "i",
+      "ck"
+    ],
+    "phonemes": [
+      "ch",
+      "i",
+      "k"
+    ],
+    "syllables": [
+      "chick"
+    ],
+    "category": "animal",
+    "level": 3,
+    "decodable": true,
+    "art": "chick"
+  },
+  {
+    "id": "circle",
+    "word": "circle",
+    "graphemes": [
+      "c",
+      "ir",
+      "c",
+      "le"
+    ],
+    "phonemes": [
+      "s",
+      "er",
+      "k",
+      "l"
+    ],
+    "syllables": [
+      "cir",
+      "cle"
+    ],
+    "category": "shape",
+    "level": 3,
+    "decodable": false,
+    "art": "circle"
+  },
+  {
+    "id": "clock",
+    "word": "clock",
+    "graphemes": [
+      "c",
+      "l",
+      "o",
+      "ck"
+    ],
+    "phonemes": [
+      "k",
+      "l",
+      "o",
+      "k"
+    ],
+    "syllables": [
+      "clock"
+    ],
+    "category": "home",
+    "level": 3,
+    "decodable": true,
+    "art": "clock"
+  },
+  {
+    "id": "coconut",
+    "word": "coconut",
+    "graphemes": [
+      "c",
+      "o",
+      "c",
+      "o",
+      "n",
+      "u",
+      "t"
+    ],
+    "phonemes": [
+      "k",
+      "oa",
+      "k",
+      "er",
+      "n",
+      "u",
+      "t"
+    ],
+    "syllables": [
+      "co",
+      "co",
+      "nut"
+    ],
+    "category": "fruit",
+    "level": 4,
+    "decodable": false,
+    "art": "coconut"
+  },
+  {
+    "id": "coin",
+    "word": "coin",
+    "graphemes": [
+      "c",
+      "oi",
+      "n"
+    ],
+    "phonemes": [
+      "k",
+      "oi",
+      "n"
+    ],
+    "syllables": [
+      "coin"
+    ],
+    "category": "money",
+    "level": 3,
+    "decodable": true,
+    "art": "coin"
+  },
+  {
+    "id": "corn",
+    "word": "corn",
+    "graphemes": [
+      "c",
+      "or",
+      "n"
+    ],
+    "phonemes": [
+      "k",
+      "or",
+      "n"
+    ],
+    "syllables": [
+      "corn"
+    ],
+    "category": "vegetable",
+    "level": 2,
+    "decodable": true,
+    "art": "corn"
+  },
+  {
+    "id": "crab",
+    "word": "crab",
+    "graphemes": [
+      "c",
+      "r",
+      "a",
+      "b"
+    ],
+    "phonemes": [
+      "k",
+      "r",
+      "a",
+      "b"
+    ],
+    "syllables": [
+      "crab"
+    ],
+    "category": "animal",
+    "level": 2,
+    "decodable": true,
+    "art": "crab"
+  },
+  {
+    "id": "crayon",
+    "word": "crayon",
+    "graphemes": [
+      "c",
+      "r",
+      "ay",
+      "o",
+      "n"
+    ],
+    "phonemes": [
+      "k",
+      "r",
+      "ai",
+      "er",
+      "n"
+    ],
+    "syllables": [
+      "cray",
+      "on"
+    ],
+    "category": "school",
+    "level": 3,
+    "decodable": false,
+    "art": "crayon"
+  },
+  {
+    "id": "cup",
+    "word": "cup",
+    "graphemes": [
+      "c",
+      "u",
+      "p"
+    ],
+    "phonemes": [
+      "k",
+      "u",
+      "p"
+    ],
+    "syllables": [
+      "cup"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "cup"
+  },
+  {
+    "id": "desk",
+    "word": "desk",
+    "graphemes": [
+      "d",
+      "e",
+      "s",
+      "k"
+    ],
+    "phonemes": [
+      "d",
+      "e",
+      "s",
+      "k"
+    ],
+    "syllables": [
+      "desk"
+    ],
+    "category": "school",
+    "level": 2,
+    "decodable": true,
+    "art": "desk"
+  },
+  {
+    "id": "dog",
+    "word": "dog",
+    "graphemes": [
+      "d",
+      "o",
+      "g"
+    ],
+    "phonemes": [
+      "d",
+      "o",
+      "g"
+    ],
+    "syllables": [
+      "dog"
+    ],
+    "category": "animal",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "dog"
+  },
+  {
+    "id": "doll",
+    "word": "doll",
+    "graphemes": [
+      "d",
+      "o",
+      "ll"
+    ],
+    "phonemes": [
+      "d",
+      "o",
+      "l"
+    ],
+    "syllables": [
+      "doll"
+    ],
+    "category": "toy",
+    "level": 2,
+    "decodable": true,
+    "art": "doll"
+  },
+  {
+    "id": "dress",
+    "word": "dress",
+    "graphemes": [
+      "d",
+      "r",
+      "e",
+      "ss"
+    ],
+    "phonemes": [
+      "d",
+      "r",
+      "e",
+      "s"
+    ],
+    "syllables": [
+      "dress"
+    ],
+    "category": "clothing",
+    "level": 3,
+    "decodable": true,
+    "art": "dress"
+  },
+  {
+    "id": "drum",
+    "word": "drum",
+    "graphemes": [
+      "d",
+      "r",
+      "u",
+      "m"
+    ],
+    "phonemes": [
+      "d",
+      "r",
+      "u",
+      "m"
+    ],
+    "syllables": [
+      "drum"
+    ],
+    "category": "toy",
+    "level": 2,
+    "decodable": true,
+    "art": "drum"
+  },
+  {
+    "id": "duck",
+    "word": "duck",
+    "graphemes": [
+      "d",
+      "u",
+      "ck"
+    ],
+    "phonemes": [
+      "d",
+      "u",
+      "k"
+    ],
+    "syllables": [
+      "duck"
+    ],
+    "category": "animal",
+    "level": 2,
+    "decodable": true,
+    "art": "duck"
+  },
+  {
+    "id": "egg",
+    "word": "egg",
+    "graphemes": [
+      "e",
+      "gg"
+    ],
+    "phonemes": [
+      "e",
+      "g"
+    ],
+    "syllables": [
+      "egg"
+    ],
+    "category": "food",
+    "level": 1,
+    "decodable": false,
+    "art": "egg"
+  },
+  {
+    "id": "elephant",
+    "word": "elephant",
+    "graphemes": [
+      "e",
+      "l",
+      "e",
+      "ph",
+      "a",
+      "n",
+      "t"
+    ],
+    "phonemes": [
+      "e",
+      "l",
+      "er",
+      "f",
+      "er",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "el",
+      "e",
+      "phant"
+    ],
+    "category": "animal",
+    "level": 4,
+    "decodable": false,
+    "art": "elephant"
+  },
+  {
+    "id": "fan",
+    "word": "fan",
+    "graphemes": [
+      "f",
+      "a",
+      "n"
+    ],
+    "phonemes": [
+      "f",
+      "a",
+      "n"
+    ],
+    "syllables": [
+      "fan"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "fan"
+  },
+  {
+    "id": "fish",
+    "word": "fish",
+    "graphemes": [
+      "f",
+      "i",
+      "sh"
+    ],
+    "phonemes": [
+      "f",
+      "i",
+      "sh"
+    ],
+    "syllables": [
+      "fish"
+    ],
+    "category": "animal",
+    "level": 2,
+    "decodable": true,
+    "art": "fish"
+  },
+  {
+    "id": "flower",
+    "word": "flower",
+    "graphemes": [
+      "f",
+      "l",
+      "ow",
+      "er"
+    ],
+    "phonemes": [
+      "f",
+      "l",
+      "ow",
+      "er"
+    ],
+    "syllables": [
+      "flow",
+      "er"
+    ],
+    "category": "nature",
+    "level": 3,
+    "decodable": true,
+    "art": "flower"
+  },
+  {
+    "id": "fork",
+    "word": "fork",
+    "graphemes": [
+      "f",
+      "or",
+      "k"
+    ],
+    "phonemes": [
+      "f",
+      "or",
+      "k"
+    ],
+    "syllables": [
+      "fork"
+    ],
+    "category": "home",
+    "level": 2,
+    "decodable": true,
+    "art": "fork"
+  },
+  {
+    "id": "fox",
+    "word": "fox",
+    "graphemes": [
+      "f",
+      "o",
+      "x"
+    ],
+    "phonemes": [
+      "f",
+      "o",
+      "ks"
+    ],
+    "syllables": [
+      "fox"
+    ],
+    "category": "animal",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "fox"
+  },
+  {
+    "id": "frog",
+    "word": "frog",
+    "graphemes": [
+      "f",
+      "r",
+      "o",
+      "g"
+    ],
+    "phonemes": [
+      "f",
+      "r",
+      "o",
+      "g"
+    ],
+    "syllables": [
+      "frog"
+    ],
+    "category": "animal",
+    "level": 2,
+    "decodable": true,
+    "art": "frog"
+  },
+  {
+    "id": "goat",
+    "word": "goat",
+    "graphemes": [
+      "g",
+      "oa",
+      "t"
+    ],
+    "phonemes": [
+      "g",
+      "oa",
+      "t"
+    ],
+    "syllables": [
+      "goat"
+    ],
+    "category": "animal",
+    "level": 2,
+    "decodable": true,
+    "art": "goat"
+  },
+  {
+    "id": "grapes",
+    "word": "grapes",
+    "graphemes": [
+      "g",
+      "r",
+      "a",
+      "p",
+      "e",
+      "s"
+    ],
+    "phonemes": [
+      "g",
+      "r",
+      "ai",
+      "p",
+      "s"
+    ],
+    "syllables": [
+      "grapes"
+    ],
+    "category": "fruit",
+    "level": 3,
+    "decodable": false,
+    "art": "grapes"
+  },
+  {
+    "id": "hand",
+    "word": "hand",
+    "graphemes": [
+      "h",
+      "a",
+      "n",
+      "d"
+    ],
+    "phonemes": [
+      "h",
+      "a",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "hand"
+    ],
+    "category": "body",
+    "level": 2,
+    "decodable": true,
+    "art": "hand"
+  },
+  {
+    "id": "hat",
+    "word": "hat",
+    "graphemes": [
+      "h",
+      "a",
+      "t"
+    ],
+    "phonemes": [
+      "h",
+      "a",
+      "t"
+    ],
+    "syllables": [
+      "hat"
+    ],
+    "category": "clothing",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "hat"
+  },
+  {
+    "id": "helicopter",
+    "word": "helicopter",
+    "graphemes": [
+      "h",
+      "e",
+      "l",
+      "i",
+      "c",
+      "o",
+      "p",
+      "t",
+      "er"
+    ],
+    "phonemes": [
+      "h",
+      "e",
+      "l",
+      "i",
+      "k",
+      "o",
+      "p",
+      "t",
+      "er"
+    ],
+    "syllables": [
+      "hel",
+      "i",
+      "cop",
+      "ter"
+    ],
+    "category": "transport",
+    "level": 5,
+    "decodable": true,
+    "art": "helicopter"
+  },
+  {
+    "id": "hen",
+    "word": "hen",
+    "graphemes": [
+      "h",
+      "e",
+      "n"
+    ],
+    "phonemes": [
+      "h",
+      "e",
+      "n"
+    ],
+    "syllables": [
+      "hen"
+    ],
+    "category": "animal",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "hen"
+  },
+  {
+    "id": "insect",
+    "word": "insect",
+    "graphemes": [
+      "i",
+      "n",
+      "s",
+      "e",
+      "c",
+      "t"
+    ],
+    "phonemes": [
+      "i",
+      "n",
+      "s",
+      "e",
+      "k",
+      "t"
+    ],
+    "syllables": [
+      "in",
+      "sect"
+    ],
+    "category": "animal",
+    "level": 3,
+    "decodable": true,
+    "art": "insect"
+  },
+  {
+    "id": "jam",
+    "word": "jam",
+    "graphemes": [
+      "j",
+      "a",
+      "m"
+    ],
+    "phonemes": [
+      "j",
+      "a",
+      "m"
+    ],
+    "syllables": [
+      "jam"
+    ],
+    "category": "food",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "jam"
+  },
+  {
+    "id": "jug",
+    "word": "jug",
+    "graphemes": [
+      "j",
+      "u",
+      "g"
+    ],
+    "phonemes": [
+      "j",
+      "u",
+      "g"
+    ],
+    "syllables": [
+      "jug"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "jug"
+  },
+  {
+    "id": "key",
+    "word": "key",
+    "graphemes": [
+      "k",
+      "ey"
+    ],
+    "phonemes": [
+      "k",
+      "ee"
+    ],
+    "syllables": [
+      "key"
+    ],
+    "category": "home",
+    "level": 2,
+    "decodable": false,
+    "art": "key"
+  },
+  {
+    "id": "kite",
+    "word": "kite",
+    "graphemes": [
+      "k",
+      "i",
+      "t",
+      "e"
+    ],
+    "phonemes": [
+      "k",
+      "igh",
+      "t"
+    ],
+    "syllables": [
+      "kite"
+    ],
+    "category": "toy",
+    "level": 3,
+    "decodable": false,
+    "art": "kite"
+  },
+  {
+    "id": "lamp",
+    "word": "lamp",
+    "graphemes": [
+      "l",
+      "a",
+      "m",
+      "p"
+    ],
+    "phonemes": [
+      "l",
+      "a",
+      "m",
+      "p"
+    ],
+    "syllables": [
+      "lamp"
+    ],
+    "category": "home",
+    "level": 2,
+    "decodable": true,
+    "art": "lamp"
+  },
+  {
+    "id": "leaf",
+    "word": "leaf",
+    "graphemes": [
+      "l",
+      "ea",
+      "f"
+    ],
+    "phonemes": [
+      "l",
+      "ee",
+      "f"
+    ],
+    "syllables": [
+      "leaf"
+    ],
+    "category": "nature",
+    "level": 3,
+    "decodable": false,
+    "art": "leaf"
+  },
+  {
+    "id": "leg",
+    "word": "leg",
+    "graphemes": [
+      "l",
+      "e",
+      "g"
+    ],
+    "phonemes": [
+      "l",
+      "e",
+      "g"
+    ],
+    "syllables": [
+      "leg"
+    ],
+    "category": "body",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "leg"
+  },
+  {
+    "id": "lemon",
+    "word": "lemon",
+    "graphemes": [
+      "l",
+      "e",
+      "m",
+      "o",
+      "n"
+    ],
+    "phonemes": [
+      "l",
+      "e",
+      "m",
+      "er",
+      "n"
+    ],
+    "syllables": [
+      "lem",
+      "on"
+    ],
+    "category": "fruit",
+    "level": 3,
+    "decodable": false,
+    "art": "lemon"
+  },
+  {
+    "id": "lion",
+    "word": "lion",
+    "graphemes": [
+      "l",
+      "i",
+      "o",
+      "n"
+    ],
+    "phonemes": [
+      "l",
+      "igh",
+      "er",
+      "n"
+    ],
+    "syllables": [
+      "li",
+      "on"
+    ],
+    "category": "animal",
+    "level": 3,
+    "decodable": false,
+    "art": "lion"
+  },
+  {
+    "id": "mango",
+    "word": "mango",
+    "graphemes": [
+      "m",
+      "a",
+      "n",
+      "g",
+      "o"
+    ],
+    "phonemes": [
+      "m",
+      "a",
+      "n",
+      "g",
+      "oa"
+    ],
+    "syllables": [
+      "man",
+      "go"
+    ],
+    "category": "fruit",
+    "level": 3,
+    "decodable": false,
+    "art": "mango"
+  },
+  {
+    "id": "monkey",
+    "word": "monkey",
+    "graphemes": [
+      "m",
+      "o",
+      "n",
+      "k",
+      "ey"
+    ],
+    "phonemes": [
+      "m",
+      "u",
+      "n",
+      "k",
+      "ee"
+    ],
+    "syllables": [
+      "mon",
+      "key"
+    ],
+    "category": "animal",
+    "level": 3,
+    "decodable": false,
+    "art": "monkey"
+  },
+  {
+    "id": "moon",
+    "word": "moon",
+    "graphemes": [
+      "m",
+      "oo",
+      "n"
+    ],
+    "phonemes": [
+      "m",
+      "oo",
+      "n"
+    ],
+    "syllables": [
+      "moon"
+    ],
+    "category": "nature",
+    "level": 2,
+    "decodable": true,
+    "art": "moon"
+  },
+  {
+    "id": "mug",
+    "word": "mug",
+    "graphemes": [
+      "m",
+      "u",
+      "g"
+    ],
+    "phonemes": [
+      "m",
+      "u",
+      "g"
+    ],
+    "syllables": [
+      "mug"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "mug"
+  },
+  {
+    "id": "net",
+    "word": "net",
+    "graphemes": [
+      "n",
+      "e",
+      "t"
+    ],
+    "phonemes": [
+      "n",
+      "e",
+      "t"
+    ],
+    "syllables": [
+      "net"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "net"
+  },
+  {
+    "id": "nut",
+    "word": "nut",
+    "graphemes": [
+      "n",
+      "u",
+      "t"
+    ],
+    "phonemes": [
+      "n",
+      "u",
+      "t"
+    ],
+    "syllables": [
+      "nut"
+    ],
+    "category": "food",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "nut"
+  },
+  {
+    "id": "octopus",
+    "word": "octopus",
+    "graphemes": [
+      "o",
+      "c",
+      "t",
+      "o",
+      "p",
+      "u",
+      "s"
+    ],
+    "phonemes": [
+      "o",
+      "k",
+      "t",
+      "er",
+      "p",
+      "er",
+      "s"
+    ],
+    "syllables": [
+      "oc",
+      "to",
+      "pus"
+    ],
+    "category": "animal",
+    "level": 4,
+    "decodable": false,
+    "art": "octopus"
+  },
+  {
+    "id": "orange",
+    "word": "orange",
+    "graphemes": [
+      "o",
+      "r",
+      "a",
+      "n",
+      "ge"
+    ],
+    "phonemes": [
+      "o",
+      "r",
+      "i",
+      "n",
+      "j"
+    ],
+    "syllables": [
+      "or",
+      "ange"
+    ],
+    "category": "fruit",
+    "level": 3,
+    "decodable": false,
+    "art": "orange"
+  },
+  {
+    "id": "pen",
+    "word": "pen",
+    "graphemes": [
+      "p",
+      "e",
+      "n"
+    ],
+    "phonemes": [
+      "p",
+      "e",
+      "n"
+    ],
+    "syllables": [
+      "pen"
+    ],
+    "category": "school",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "pen"
+  },
+  {
+    "id": "pencil",
+    "word": "pencil",
+    "graphemes": [
+      "p",
+      "e",
+      "n",
+      "c",
+      "i",
+      "l"
+    ],
+    "phonemes": [
+      "p",
+      "e",
+      "n",
+      "s",
+      "i",
+      "l"
+    ],
+    "syllables": [
+      "pen",
+      "cil"
+    ],
+    "category": "school",
+    "level": 3,
+    "decodable": false,
+    "art": "pencil"
+  },
+  {
+    "id": "pig",
+    "word": "pig",
+    "graphemes": [
+      "p",
+      "i",
+      "g"
+    ],
+    "phonemes": [
+      "p",
+      "i",
+      "g"
+    ],
+    "syllables": [
+      "pig"
+    ],
+    "category": "animal",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "pig"
+  },
+  {
+    "id": "pineapple",
+    "word": "pineapple",
+    "graphemes": [
+      "p",
+      "i",
+      "n",
+      "e",
+      "a",
+      "pp",
+      "le"
+    ],
+    "phonemes": [
+      "p",
+      "igh",
+      "n",
+      "a",
+      "p",
+      "l"
+    ],
+    "syllables": [
+      "pine",
+      "ap",
+      "ple"
+    ],
+    "category": "fruit",
+    "level": 4,
+    "decodable": false,
+    "art": "pineapple"
+  },
+  {
+    "id": "planet",
+    "word": "planet",
+    "graphemes": [
+      "p",
+      "l",
+      "a",
+      "n",
+      "e",
+      "t"
+    ],
+    "phonemes": [
+      "p",
+      "l",
+      "a",
+      "n",
+      "e",
+      "t"
+    ],
+    "syllables": [
+      "plan",
+      "et"
+    ],
+    "category": "space",
+    "level": 3,
+    "decodable": true,
+    "art": "planet"
+  },
+  {
+    "id": "pot",
+    "word": "pot",
+    "graphemes": [
+      "p",
+      "o",
+      "t"
+    ],
+    "phonemes": [
+      "p",
+      "o",
+      "t"
+    ],
+    "syllables": [
+      "pot"
+    ],
+    "category": "home",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "pot"
+  },
+  {
+    "id": "queen",
+    "word": "queen",
+    "graphemes": [
+      "qu",
+      "ee",
+      "n"
+    ],
+    "phonemes": [
+      "kw",
+      "ee",
+      "n"
+    ],
+    "syllables": [
+      "queen"
+    ],
+    "category": "people",
+    "level": 3,
+    "decodable": true,
+    "art": "queen"
+  },
+  {
+    "id": "rabbit",
+    "word": "rabbit",
+    "graphemes": [
+      "r",
+      "a",
+      "bb",
+      "i",
+      "t"
+    ],
+    "phonemes": [
+      "r",
+      "a",
+      "b",
+      "i",
+      "t"
+    ],
+    "syllables": [
+      "rab",
+      "bit"
+    ],
+    "category": "animal",
+    "level": 3,
+    "decodable": false,
+    "art": "rabbit"
+  },
+  {
+    "id": "ring",
+    "word": "ring",
+    "graphemes": [
+      "r",
+      "i",
+      "ng"
+    ],
+    "phonemes": [
+      "r",
+      "i",
+      "ng"
+    ],
+    "syllables": [
+      "ring"
+    ],
+    "category": "toy",
+    "level": 2,
+    "decodable": true,
+    "art": "ring"
+  },
+  {
+    "id": "rocket",
+    "word": "rocket",
+    "graphemes": [
+      "r",
+      "o",
+      "ck",
+      "e",
+      "t"
+    ],
+    "phonemes": [
+      "r",
+      "o",
+      "k",
+      "e",
+      "t"
+    ],
+    "syllables": [
+      "rock",
+      "et"
+    ],
+    "category": "transport",
+    "level": 3,
+    "decodable": true,
+    "art": "rocket"
+  },
+  {
+    "id": "ruler",
+    "word": "ruler",
+    "graphemes": [
+      "r",
+      "u",
+      "l",
+      "er"
+    ],
+    "phonemes": [
+      "r",
+      "oo",
+      "l",
+      "er"
+    ],
+    "syllables": [
+      "ru",
+      "ler"
+    ],
+    "category": "school",
+    "level": 3,
+    "decodable": false,
+    "art": "ruler"
+  },
+  {
+    "id": "shell",
+    "word": "shell",
+    "graphemes": [
+      "sh",
+      "e",
+      "ll"
+    ],
+    "phonemes": [
+      "sh",
+      "e",
+      "l"
+    ],
+    "syllables": [
+      "shell"
+    ],
+    "category": "nature",
+    "level": 2,
+    "decodable": true,
+    "art": "shell"
+  },
+  {
+    "id": "ship",
+    "word": "ship",
+    "graphemes": [
+      "sh",
+      "i",
+      "p"
+    ],
+    "phonemes": [
+      "sh",
+      "i",
+      "p"
+    ],
+    "syllables": [
+      "ship"
+    ],
+    "category": "transport",
+    "level": 2,
+    "decodable": true,
+    "art": "ship"
+  },
+  {
+    "id": "shoe",
+    "word": "shoe",
+    "graphemes": [
+      "sh",
+      "oe"
+    ],
+    "phonemes": [
+      "sh",
+      "oo"
+    ],
+    "syllables": [
+      "shoe"
+    ],
+    "category": "clothing",
+    "level": 3,
+    "decodable": false,
+    "art": "shoe"
+  },
+  {
+    "id": "sock",
+    "word": "sock",
+    "graphemes": [
+      "s",
+      "o",
+      "ck"
+    ],
+    "phonemes": [
+      "s",
+      "o",
+      "k"
+    ],
+    "syllables": [
+      "sock"
+    ],
+    "category": "clothing",
+    "level": 2,
+    "decodable": true,
+    "art": "sock"
+  },
+  {
+    "id": "spoon",
+    "word": "spoon",
+    "graphemes": [
+      "s",
+      "p",
+      "oo",
+      "n"
+    ],
+    "phonemes": [
+      "s",
+      "p",
+      "oo",
+      "n"
+    ],
+    "syllables": [
+      "spoon"
+    ],
+    "category": "home",
+    "level": 3,
+    "decodable": true,
+    "art": "spoon"
+  },
+  {
+    "id": "square",
+    "word": "square",
+    "graphemes": [
+      "s",
+      "qu",
+      "are"
+    ],
+    "phonemes": [
+      "s",
+      "kw",
+      "air"
+    ],
+    "syllables": [
+      "square"
+    ],
+    "category": "shape",
+    "level": 4,
+    "decodable": false,
+    "art": "square"
+  },
+  {
+    "id": "star",
+    "word": "star",
+    "graphemes": [
+      "s",
+      "t",
+      "ar"
+    ],
+    "phonemes": [
+      "s",
+      "t",
+      "ar"
+    ],
+    "syllables": [
+      "star"
+    ],
+    "category": "nature",
+    "level": 2,
+    "decodable": true,
+    "art": "star"
+  },
+  {
+    "id": "sun",
+    "word": "sun",
+    "graphemes": [
+      "s",
+      "u",
+      "n"
+    ],
+    "phonemes": [
+      "s",
+      "u",
+      "n"
+    ],
+    "syllables": [
+      "sun"
+    ],
+    "category": "nature",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "sun"
+  },
+  {
+    "id": "table",
+    "word": "table",
+    "graphemes": [
+      "t",
+      "a",
+      "b",
+      "le"
+    ],
+    "phonemes": [
+      "t",
+      "ai",
+      "b",
+      "l"
+    ],
+    "syllables": [
+      "ta",
+      "ble"
+    ],
+    "category": "home",
+    "level": 3,
+    "decodable": false,
+    "art": "table"
+  },
+  {
+    "id": "thumb",
+    "word": "thumb",
+    "graphemes": [
+      "th",
+      "u",
+      "m",
+      "b"
+    ],
+    "phonemes": [
+      "th",
+      "u",
+      "m"
+    ],
+    "syllables": [
+      "thumb"
+    ],
+    "category": "body",
+    "level": 3,
+    "decodable": false,
+    "art": "thumb"
+  },
+  {
+    "id": "tomato",
+    "word": "tomato",
+    "graphemes": [
+      "t",
+      "o",
+      "m",
+      "a",
+      "t",
+      "o"
+    ],
+    "phonemes": [
+      "t",
+      "er",
+      "m",
+      "ar",
+      "t",
+      "oa"
+    ],
+    "syllables": [
+      "to",
+      "ma",
+      "to"
+    ],
+    "category": "vegetable",
+    "level": 4,
+    "decodable": false,
+    "art": "tomato"
+  },
+  {
+    "id": "tree",
+    "word": "tree",
+    "graphemes": [
+      "t",
+      "r",
+      "ee"
+    ],
+    "phonemes": [
+      "t",
+      "r",
+      "ee"
+    ],
+    "syllables": [
+      "tree"
+    ],
+    "category": "nature",
+    "level": 2,
+    "decodable": true,
+    "art": "tree"
+  },
+  {
+    "id": "triangle",
+    "word": "triangle",
+    "graphemes": [
+      "t",
+      "r",
+      "i",
+      "a",
+      "n",
+      "g",
+      "le"
+    ],
+    "phonemes": [
+      "t",
+      "r",
+      "igh",
+      "a",
+      "n",
+      "g",
+      "l"
+    ],
+    "syllables": [
+      "tri",
+      "an",
+      "gle"
+    ],
+    "category": "shape",
+    "level": 4,
+    "decodable": false,
+    "art": "triangle"
+  },
+  {
+    "id": "umbrella",
+    "word": "umbrella",
+    "graphemes": [
+      "u",
+      "m",
+      "b",
+      "r",
+      "e",
+      "ll",
+      "a"
+    ],
+    "phonemes": [
+      "u",
+      "m",
+      "b",
+      "r",
+      "e",
+      "l",
+      "er"
+    ],
+    "syllables": [
+      "um",
+      "brel",
+      "la"
+    ],
+    "category": "home",
+    "level": 4,
+    "decodable": false,
+    "art": "umbrella"
+  },
+  {
+    "id": "van",
+    "word": "van",
+    "graphemes": [
+      "v",
+      "a",
+      "n"
+    ],
+    "phonemes": [
+      "v",
+      "a",
+      "n"
+    ],
+    "syllables": [
+      "van"
+    ],
+    "category": "transport",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "van"
+  },
+  {
+    "id": "watermelon",
+    "word": "watermelon",
+    "graphemes": [
+      "w",
+      "a",
+      "t",
+      "er",
+      "m",
+      "e",
+      "l",
+      "o",
+      "n"
+    ],
+    "phonemes": [
+      "w",
+      "or",
+      "t",
+      "er",
+      "m",
+      "e",
+      "l",
+      "er",
+      "n"
+    ],
+    "syllables": [
+      "wa",
+      "ter",
+      "mel",
+      "on"
+    ],
+    "category": "fruit",
+    "level": 5,
+    "decodable": false,
+    "art": "watermelon"
+  },
+  {
+    "id": "web",
+    "word": "web",
+    "graphemes": [
+      "w",
+      "e",
+      "b"
+    ],
+    "phonemes": [
+      "w",
+      "e",
+      "b"
+    ],
+    "syllables": [
+      "web"
+    ],
+    "category": "nature",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "web"
+  },
+  {
+    "id": "whale",
+    "word": "whale",
+    "graphemes": [
+      "wh",
+      "a",
+      "l",
+      "e"
+    ],
+    "phonemes": [
+      "wh",
+      "ai",
+      "l"
+    ],
+    "syllables": [
+      "whale"
+    ],
+    "category": "animal",
+    "level": 3,
+    "decodable": false,
+    "art": "whale"
+  },
+  {
+    "id": "wheel",
+    "word": "wheel",
+    "graphemes": [
+      "wh",
+      "ee",
+      "l"
+    ],
+    "phonemes": [
+      "wh",
+      "ee",
+      "l"
+    ],
+    "syllables": [
+      "wheel"
+    ],
+    "category": "transport",
+    "level": 3,
+    "decodable": true,
+    "art": "wheel"
+  },
+  {
+    "id": "window",
+    "word": "window",
+    "graphemes": [
+      "w",
+      "i",
+      "n",
+      "d",
+      "ow"
+    ],
+    "phonemes": [
+      "w",
+      "i",
+      "n",
+      "d",
+      "oa"
+    ],
+    "syllables": [
+      "win",
+      "dow"
+    ],
+    "category": "home",
+    "level": 3,
+    "decodable": false,
+    "art": "window"
+  },
+  {
+    "id": "yam",
+    "word": "yam",
+    "graphemes": [
+      "y",
+      "a",
+      "m"
+    ],
+    "phonemes": [
+      "y",
+      "a",
+      "m"
+    ],
+    "syllables": [
+      "yam"
+    ],
+    "category": "vegetable",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "yam"
+  },
+  {
+    "id": "yoyo",
+    "word": "yoyo",
+    "graphemes": [
+      "y",
+      "o",
+      "y",
+      "o"
+    ],
+    "phonemes": [
+      "y",
+      "oa",
+      "y",
+      "oa"
+    ],
+    "syllables": [
+      "yo",
+      "yo"
+    ],
+    "category": "toy",
+    "level": 3,
+    "decodable": false,
+    "art": "yoyo"
+  },
+  {
+    "id": "zebra",
+    "word": "zebra",
+    "graphemes": [
+      "z",
+      "e",
+      "b",
+      "r",
+      "a"
+    ],
+    "phonemes": [
+      "z",
+      "ee",
+      "b",
+      "r",
+      "er"
+    ],
+    "syllables": [
+      "ze",
+      "bra"
+    ],
+    "category": "animal",
+    "level": 3,
+    "decodable": false,
+    "art": "zebra"
+  },
+  {
+    "id": "zip",
+    "word": "zip",
+    "graphemes": [
+      "z",
+      "i",
+      "p"
+    ],
+    "phonemes": [
+      "z",
+      "i",
+      "p"
+    ],
+    "syllables": [
+      "zip"
+    ],
+    "category": "clothing",
+    "level": 1,
+    "decodable": true,
+    "pattern": "cvc",
+    "art": "zip"
+  }
+]

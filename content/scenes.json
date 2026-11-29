@@ -1,0 +1,3167 @@
+[
+  {
+    "id": "kitchen",
+    "name": "Kitchen",
+    "background": "kitchen",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.153,
+        "y": 0.381,
+        "size": 0.162
+      },
+      {
+        "x": 0.371,
+        "y": 0.38,
+        "size": 0.164
+      },
+      {
+        "x": 0.616,
+        "y": 0.36,
+        "size": 0.179
+      },
+      {
+        "x": 0.855,
+        "y": 0.341,
+        "size": 0.188
+      },
+      {
+        "x": 0.124,
+        "y": 0.594,
+        "size": 0.175
+      },
+      {
+        "x": 0.364,
+        "y": 0.59,
+        "size": 0.182
+      },
+      {
+        "x": 0.612,
+        "y": 0.6,
+        "size": 0.161
+      },
+      {
+        "x": 0.894,
+        "y": 0.594,
+        "size": 0.185
+      },
+      {
+        "x": 0.125,
+        "y": 0.844,
+        "size": 0.177
+      },
+      {
+        "x": 0.368,
+        "y": 0.87,
+        "size": 0.178
+      },
+      {
+        "x": 0.599,
+        "y": 0.844,
+        "size": 0.172
+      },
+      {
+        "x": 0.843,
+        "y": 0.885,
+        "size": 0.171
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "cup",
+        "word": "cup",
+        "art": "cup",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "cup"
+      },
+      {
+        "id": "pot",
+        "word": "pot",
+        "art": "pot",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "pot"
+      },
+      {
+        "id": "mug",
+        "word": "mug",
+        "art": "mug",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "mug"
+      },
+      {
+        "id": "jug",
+        "word": "jug",
+        "art": "jug",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "jug"
+      },
+      {
+        "id": "spoon",
+        "word": "spoon",
+        "art": "spoon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "spoon"
+      },
+      {
+        "id": "fork",
+        "word": "fork",
+        "art": "fork",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "fork"
+      },
+      {
+        "id": "egg",
+        "word": "egg",
+        "art": "egg",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "egg"
+      },
+      {
+        "id": "jam",
+        "word": "jam",
+        "art": "jam",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "jam"
+      },
+      {
+        "id": "apple",
+        "word": "apple",
+        "art": "apple",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "apple"
+      },
+      {
+        "id": "banana",
+        "word": "banana",
+        "art": "banana",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "banana"
+      },
+      {
+        "id": "orange",
+        "word": "orange",
+        "art": "orange",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "orange"
+      },
+      {
+        "id": "mango",
+        "word": "mango",
+        "art": "mango",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "mango"
+      },
+      {
+        "id": "key",
+        "word": "key",
+        "art": "key",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "key"
+      },
+      {
+        "id": "clock",
+        "word": "clock",
+        "art": "clock",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "clock"
+      },
+      {
+        "id": "table",
+        "word": "table",
+        "art": "table",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "table"
+      },
+      {
+        "id": "broom",
+        "word": "broom",
+        "art": "broom",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "broom"
+      }
+    ]
+  },
+  {
+    "id": "classroom",
+    "name": "Classroom",
+    "background": "classroom",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.108,
+        "y": 0.377,
+        "size": 0.182
+      },
+      {
+        "x": 0.351,
+        "y": 0.347,
+        "size": 0.163
+      },
+      {
+        "x": 0.64,
+        "y": 0.346,
+        "size": 0.176
+      },
+      {
+        "x": 0.881,
+        "y": 0.346,
+        "size": 0.172
+      },
+      {
+        "x": 0.111,
+        "y": 0.616,
+        "size": 0.166
+      },
+      {
+        "x": 0.39,
+        "y": 0.627,
+        "size": 0.168
+      },
+      {
+        "x": 0.636,
+        "y": 0.601,
+        "size": 0.162
+      },
+      {
+        "x": 0.873,
+        "y": 0.608,
+        "size": 0.16
+      },
+      {
+        "x": 0.139,
+        "y": 0.869,
+        "size": 0.175
+      },
+      {
+        "x": 0.374,
+        "y": 0.855,
+        "size": 0.189
+      },
+      {
+        "x": 0.616,
+        "y": 0.837,
+        "size": 0.184
+      },
+      {
+        "x": 0.89,
+        "y": 0.835,
+        "size": 0.174
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "book",
+        "word": "book",
+        "art": "book",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "book"
+      },
+      {
+        "id": "pen",
+        "word": "pen",
+        "art": "pen",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "pen"
+      },
+      {
+        "id": "pencil",
+        "word": "pencil",
+        "art": "pencil",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "pencil"
+      },
+      {
+        "id": "ruler",
+        "word": "ruler",
+        "art": "ruler",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ruler"
+      },
+      {
+        "id": "crayon",
+        "word": "crayon",
+        "art": "crayon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "crayon"
+      },
+      {
+        "id": "bag",
+        "word": "bag",
+        "art": "bag",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bag"
+      },
+      {
+        "id": "desk",
+        "word": "desk",
+        "art": "desk",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "desk"
+      },
+      {
+        "id": "chair",
+        "word": "chair",
+        "art": "chair",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "chair"
+      },
+      {
+        "id": "clock",
+        "word": "clock",
+        "art": "clock",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "clock"
+      },
+      {
+        "id": "circle",
+        "word": "circle",
+        "art": "circle",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "circle"
+      },
+      {
+        "id": "square",
+        "word": "square",
+        "art": "square",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "square"
+      },
+      {
+        "id": "triangle",
+        "word": "triangle",
+        "art": "triangle",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "triangle"
+      },
+      {
+        "id": "star",
+        "word": "star",
+        "art": "star",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "star"
+      },
+      {
+        "id": "cap",
+        "word": "cap",
+        "art": "cap",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "cap"
+      }
+    ]
+  },
+  {
+    "id": "market",
+    "name": "Market",
+    "background": "market",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.122,
+        "y": 0.372,
+        "size": 0.172
+      },
+      {
+        "x": 0.391,
+        "y": 0.364,
+        "size": 0.162
+      },
+      {
+        "x": 0.604,
+        "y": 0.383,
+        "size": 0.173
+      },
+      {
+        "x": 0.848,
+        "y": 0.35,
+        "size": 0.187
+      },
+      {
+        "x": 0.158,
+        "y": 0.587,
+        "size": 0.187
+      },
+      {
+        "x": 0.357,
+        "y": 0.614,
+        "size": 0.185
+      },
+      {
+        "x": 0.6,
+        "y": 0.602,
+        "size": 0.164
+      },
+      {
+        "x": 0.853,
+        "y": 0.622,
+        "size": 0.166
+      },
+      {
+        "x": 0.153,
+        "y": 0.844,
+        "size": 0.174
+      },
+      {
+        "x": 0.381,
+        "y": 0.84,
+        "size": 0.17
+      },
+      {
+        "x": 0.633,
+        "y": 0.881,
+        "size": 0.167
+      },
+      {
+        "x": 0.876,
+        "y": 0.836,
+        "size": 0.177
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "mango",
+        "word": "mango",
+        "art": "mango",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "mango"
+      },
+      {
+        "id": "banana",
+        "word": "banana",
+        "art": "banana",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "banana"
+      },
+      {
+        "id": "orange",
+        "word": "orange",
+        "art": "orange",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "orange"
+      },
+      {
+        "id": "yam",
+        "word": "yam",
+        "art": "yam",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "yam"
+      },
+      {
+        "id": "tomato",
+        "word": "tomato",
+        "art": "tomato",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tomato"
+      },
+      {
+        "id": "coconut",
+        "word": "coconut",
+        "art": "coconut",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "coconut"
+      },
+      {
+        "id": "pineapple",
+        "word": "pineapple",
+        "art": "pineapple",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "pineapple"
+      },
+      {
+        "id": "lemon",
+        "word": "lemon",
+        "art": "lemon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "lemon"
+      },
+      {
+        "id": "carrot",
+        "word": "carrot",
+        "art": "carrot",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "carrot"
+      },
+      {
+        "id": "corn",
+        "word": "corn",
+        "art": "corn",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "corn"
+      },
+      {
+        "id": "egg",
+        "word": "egg",
+        "art": "egg",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "egg"
+      },
+      {
+        "id": "fish",
+        "word": "fish",
+        "art": "fish",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "fish"
+      },
+      {
+        "id": "grapes",
+        "word": "grapes",
+        "art": "grapes",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "grapes"
+      },
+      {
+        "id": "watermelon",
+        "word": "watermelon",
+        "art": "watermelon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "watermelon"
+      },
+      {
+        "id": "coin",
+        "word": "coin",
+        "art": "coin",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "coin"
+      }
+    ]
+  },
+  {
+    "id": "farm",
+    "name": "Farm",
+    "background": "farm",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.136,
+        "y": 0.368,
+        "size": 0.162
+      },
+      {
+        "x": 0.37,
+        "y": 0.38,
+        "size": 0.161
+      },
+      {
+        "x": 0.628,
+        "y": 0.369,
+        "size": 0.17
+      },
+      {
+        "x": 0.874,
+        "y": 0.355,
+        "size": 0.171
+      },
+      {
+        "x": 0.146,
+        "y": 0.608,
+        "size": 0.177
+      },
+      {
+        "x": 0.383,
+        "y": 0.601,
+        "size": 0.171
+      },
+      {
+        "x": 0.624,
+        "y": 0.603,
+        "size": 0.165
+      },
+      {
+        "x": 0.893,
+        "y": 0.585,
+        "size": 0.171
+      },
+      {
+        "x": 0.107,
+        "y": 0.869,
+        "size": 0.172
+      },
+      {
+        "x": 0.387,
+        "y": 0.875,
+        "size": 0.181
+      },
+      {
+        "x": 0.65,
+        "y": 0.874,
+        "size": 0.179
+      },
+      {
+        "x": 0.862,
+        "y": 0.837,
+        "size": 0.18
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "goat",
+        "word": "goat",
+        "art": "goat",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "goat"
+      },
+      {
+        "id": "hen",
+        "word": "hen",
+        "art": "hen",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "hen"
+      },
+      {
+        "id": "chick",
+        "word": "chick",
+        "art": "chick",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "chick"
+      },
+      {
+        "id": "pig",
+        "word": "pig",
+        "art": "pig",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "pig"
+      },
+      {
+        "id": "duck",
+        "word": "duck",
+        "art": "duck",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "duck"
+      },
+      {
+        "id": "dog",
+        "word": "dog",
+        "art": "dog",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "dog"
+      },
+      {
+        "id": "cat",
+        "word": "cat",
+        "art": "cat",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "cat"
+      },
+      {
+        "id": "corn",
+        "word": "corn",
+        "art": "corn",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "corn"
+      },
+      {
+        "id": "carrot",
+        "word": "carrot",
+        "art": "carrot",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "carrot"
+      },
+      {
+        "id": "bucket",
+        "word": "bucket",
+        "art": "bucket",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bucket"
+      },
+      {
+        "id": "egg",
+        "word": "egg",
+        "art": "egg",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "egg"
+      },
+      {
+        "id": "tree",
+        "word": "tree",
+        "art": "tree",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tree"
+      },
+      {
+        "id": "rabbit",
+        "word": "rabbit",
+        "art": "rabbit",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "rabbit"
+      },
+      {
+        "id": "sun",
+        "word": "sun",
+        "art": "sun",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "sun"
+      }
+    ]
+  },
+  {
+    "id": "bedroom",
+    "name": "Bedroom",
+    "background": "bedroom",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.15,
+        "y": 0.364,
+        "size": 0.181
+      },
+      {
+        "x": 0.35,
+        "y": 0.347,
+        "size": 0.19
+      },
+      {
+        "x": 0.652,
+        "y": 0.355,
+        "size": 0.167
+      },
+      {
+        "x": 0.901,
+        "y": 0.359,
+        "size": 0.185
+      },
+      {
+        "x": 0.133,
+        "y": 0.63,
+        "size": 0.168
+      },
+      {
+        "x": 0.35,
+        "y": 0.588,
+        "size": 0.188
+      },
+      {
+        "x": 0.648,
+        "y": 0.604,
+        "size": 0.166
+      },
+      {
+        "x": 0.872,
+        "y": 0.599,
+        "size": 0.177
+      },
+      {
+        "x": 0.12,
+        "y": 0.844,
+        "size": 0.171
+      },
+      {
+        "x": 0.393,
+        "y": 0.86,
+        "size": 0.162
+      },
+      {
+        "x": 0.607,
+        "y": 0.867,
+        "size": 0.162
+      },
+      {
+        "x": 0.848,
+        "y": 0.837,
+        "size": 0.183
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "bed",
+        "word": "bed",
+        "art": "bed",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bed"
+      },
+      {
+        "id": "lamp",
+        "word": "lamp",
+        "art": "lamp",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "lamp"
+      },
+      {
+        "id": "book",
+        "word": "book",
+        "art": "book",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "book"
+      },
+      {
+        "id": "doll",
+        "word": "doll",
+        "art": "doll",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "doll"
+      },
+      {
+        "id": "ball",
+        "word": "ball",
+        "art": "ball",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ball"
+      },
+      {
+        "id": "drum",
+        "word": "drum",
+        "art": "drum",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "drum"
+      },
+      {
+        "id": "yoyo",
+        "word": "yoyo",
+        "art": "yoyo",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "yoyo"
+      },
+      {
+        "id": "sock",
+        "word": "sock",
+        "art": "sock",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "sock"
+      },
+      {
+        "id": "shoe",
+        "word": "shoe",
+        "art": "shoe",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "shoe"
+      },
+      {
+        "id": "hat",
+        "word": "hat",
+        "art": "hat",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "hat"
+      },
+      {
+        "id": "dress",
+        "word": "dress",
+        "art": "dress",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "dress"
+      },
+      {
+        "id": "clock",
+        "word": "clock",
+        "art": "clock",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "clock"
+      },
+      {
+        "id": "window",
+        "word": "window",
+        "art": "window",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "window"
+      },
+      {
+        "id": "kite",
+        "word": "kite",
+        "art": "kite",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "kite"
+      }
+    ]
+  },
+  {
+    "id": "playground",
+    "name": "Playground",
+    "background": "playground",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.104,
+        "y": 0.359,
+        "size": 0.171
+      },
+      {
+        "x": 0.39,
+        "y": 0.364,
+        "size": 0.188
+      },
+      {
+        "x": 0.616,
+        "y": 0.342,
+        "size": 0.164
+      },
+      {
+        "x": 0.867,
+        "y": 0.364,
+        "size": 0.17
+      },
+      {
+        "x": 0.12,
+        "y": 0.601,
+        "size": 0.189
+      },
+      {
+        "x": 0.376,
+        "y": 0.625,
+        "size": 0.174
+      },
+      {
+        "x": 0.612,
+        "y": 0.605,
+        "size": 0.168
+      },
+      {
+        "x": 0.852,
+        "y": 0.613,
+        "size": 0.182
+      },
+      {
+        "x": 0.134,
+        "y": 0.869,
+        "size": 0.169
+      },
+      {
+        "x": 0.399,
+        "y": 0.845,
+        "size": 0.173
+      },
+      {
+        "x": 0.624,
+        "y": 0.861,
+        "size": 0.174
+      },
+      {
+        "x": 0.894,
+        "y": 0.838,
+        "size": 0.186
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "ball",
+        "word": "ball",
+        "art": "ball",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ball"
+      },
+      {
+        "id": "kite",
+        "word": "kite",
+        "art": "kite",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "kite"
+      },
+      {
+        "id": "yoyo",
+        "word": "yoyo",
+        "art": "yoyo",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "yoyo"
+      },
+      {
+        "id": "drum",
+        "word": "drum",
+        "art": "drum",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "drum"
+      },
+      {
+        "id": "bag",
+        "word": "bag",
+        "art": "bag",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bag"
+      },
+      {
+        "id": "cap",
+        "word": "cap",
+        "art": "cap",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "cap"
+      },
+      {
+        "id": "shoe",
+        "word": "shoe",
+        "art": "shoe",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "shoe"
+      },
+      {
+        "id": "tree",
+        "word": "tree",
+        "art": "tree",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tree"
+      },
+      {
+        "id": "sun",
+        "word": "sun",
+        "art": "sun",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "sun"
+      },
+      {
+        "id": "bus",
+        "word": "bus",
+        "art": "bus",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bus"
+      },
+      {
+        "id": "butterfly",
+        "word": "butterfly",
+        "art": "butterfly",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "butterfly"
+      },
+      {
+        "id": "flower",
+        "word": "flower",
+        "art": "flower",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "flower"
+      },
+      {
+        "id": "wheel",
+        "word": "wheel",
+        "art": "wheel",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "wheel"
+      }
+    ]
+  },
+  {
+    "id": "zoo",
+    "name": "Zoo",
+    "background": "zoo",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.118,
+        "y": 0.355,
+        "size": 0.161
+      },
+      {
+        "x": 0.37,
+        "y": 0.38,
+        "size": 0.187
+      },
+      {
+        "x": 0.641,
+        "y": 0.378,
+        "size": 0.161
+      },
+      {
+        "x": 0.894,
+        "y": 0.368,
+        "size": 0.184
+      },
+      {
+        "x": 0.108,
+        "y": 0.623,
+        "size": 0.18
+      },
+      {
+        "x": 0.402,
+        "y": 0.612,
+        "size": 0.161
+      },
+      {
+        "x": 0.635,
+        "y": 0.606,
+        "size": 0.169
+      },
+      {
+        "x": 0.892,
+        "y": 0.626,
+        "size": 0.187
+      },
+      {
+        "x": 0.148,
+        "y": 0.844,
+        "size": 0.168
+      },
+      {
+        "x": 0.406,
+        "y": 0.88,
+        "size": 0.183
+      },
+      {
+        "x": 0.641,
+        "y": 0.854,
+        "size": 0.186
+      },
+      {
+        "x": 0.88,
+        "y": 0.838,
+        "size": 0.189
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "lion",
+        "word": "lion",
+        "art": "lion",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "lion"
+      },
+      {
+        "id": "zebra",
+        "word": "zebra",
+        "art": "zebra",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "zebra"
+      },
+      {
+        "id": "elephant",
+        "word": "elephant",
+        "art": "elephant",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "elephant"
+      },
+      {
+        "id": "monkey",
+        "word": "monkey",
+        "art": "monkey",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "monkey"
+      },
+      {
+        "id": "goat",
+        "word": "goat",
+        "art": "goat",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "goat"
+      },
+      {
+        "id": "rabbit",
+        "word": "rabbit",
+        "art": "rabbit",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "rabbit"
+      },
+      {
+        "id": "duck",
+        "word": "duck",
+        "art": "duck",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "duck"
+      },
+      {
+        "id": "frog",
+        "word": "frog",
+        "art": "frog",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "frog"
+      },
+      {
+        "id": "fox",
+        "word": "fox",
+        "art": "fox",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "fox"
+      },
+      {
+        "id": "octopus",
+        "word": "octopus",
+        "art": "octopus",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "octopus"
+      },
+      {
+        "id": "whale",
+        "word": "whale",
+        "art": "whale",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "whale"
+      },
+      {
+        "id": "tree",
+        "word": "tree",
+        "art": "tree",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tree"
+      },
+      {
+        "id": "insect",
+        "word": "insect",
+        "art": "insect",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "insect"
+      }
+    ]
+  },
+  {
+    "id": "garden",
+    "name": "Garden",
+    "background": "garden",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.132,
+        "y": 0.351,
+        "size": 0.181
+      },
+      {
+        "x": 0.35,
+        "y": 0.347,
+        "size": 0.186
+      },
+      {
+        "x": 0.605,
+        "y": 0.364,
+        "size": 0.188
+      },
+      {
+        "x": 0.86,
+        "y": 0.373,
+        "size": 0.169
+      },
+      {
+        "x": 0.155,
+        "y": 0.594,
+        "size": 0.171
+      },
+      {
+        "x": 0.369,
+        "y": 0.598,
+        "size": 0.177
+      },
+      {
+        "x": 0.599,
+        "y": 0.607,
+        "size": 0.17
+      },
+      {
+        "x": 0.871,
+        "y": 0.59,
+        "size": 0.163
+      },
+      {
+        "x": 0.102,
+        "y": 0.869,
+        "size": 0.166
+      },
+      {
+        "x": 0.352,
+        "y": 0.865,
+        "size": 0.164
+      },
+      {
+        "x": 0.598,
+        "y": 0.848,
+        "size": 0.169
+      },
+      {
+        "x": 0.866,
+        "y": 0.839,
+        "size": 0.162
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "flower",
+        "word": "flower",
+        "art": "flower",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "flower"
+      },
+      {
+        "id": "leaf",
+        "word": "leaf",
+        "art": "leaf",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "leaf"
+      },
+      {
+        "id": "tree",
+        "word": "tree",
+        "art": "tree",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tree"
+      },
+      {
+        "id": "butterfly",
+        "word": "butterfly",
+        "art": "butterfly",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "butterfly"
+      },
+      {
+        "id": "caterpillar",
+        "word": "caterpillar",
+        "art": "caterpillar",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "caterpillar"
+      },
+      {
+        "id": "insect",
+        "word": "insect",
+        "art": "insect",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "insect"
+      },
+      {
+        "id": "ant",
+        "word": "ant",
+        "art": "ant",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ant"
+      },
+      {
+        "id": "frog",
+        "word": "frog",
+        "art": "frog",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "frog"
+      },
+      {
+        "id": "tomato",
+        "word": "tomato",
+        "art": "tomato",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tomato"
+      },
+      {
+        "id": "carrot",
+        "word": "carrot",
+        "art": "carrot",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "carrot"
+      },
+      {
+        "id": "web",
+        "word": "web",
+        "art": "web",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "web"
+      },
+      {
+        "id": "sun",
+        "word": "sun",
+        "art": "sun",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "sun"
+      },
+      {
+        "id": "bucket",
+        "word": "bucket",
+        "art": "bucket",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bucket"
+      },
+      {
+        "id": "umbrella",
+        "word": "umbrella",
+        "art": "umbrella",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "umbrella"
+      }
+    ]
+  },
+  {
+    "id": "underwater",
+    "name": "Under the Sea",
+    "background": "underwater",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.147,
+        "y": 0.346,
+        "size": 0.171
+      },
+      {
+        "x": 0.39,
+        "y": 0.364,
+        "size": 0.185
+      },
+      {
+        "x": 0.629,
+        "y": 0.351,
+        "size": 0.185
+      },
+      {
+        "x": 0.887,
+        "y": 0.378,
+        "size": 0.183
+      },
+      {
+        "x": 0.142,
+        "y": 0.616,
+        "size": 0.162
+      },
+      {
+        "x": 0.395,
+        "y": 0.585,
+        "size": 0.164
+      },
+      {
+        "x": 0.623,
+        "y": 0.608,
+        "size": 0.172
+      },
+      {
+        "x": 0.851,
+        "y": 0.604,
+        "size": 0.168
+      },
+      {
+        "x": 0.116,
+        "y": 0.844,
+        "size": 0.165
+      },
+      {
+        "x": 0.358,
+        "y": 0.85,
+        "size": 0.175
+      },
+      {
+        "x": 0.615,
+        "y": 0.841,
+        "size": 0.181
+      },
+      {
+        "x": 0.853,
+        "y": 0.839,
+        "size": 0.165
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "fish",
+        "word": "fish",
+        "art": "fish",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "fish"
+      },
+      {
+        "id": "octopus",
+        "word": "octopus",
+        "art": "octopus",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "octopus"
+      },
+      {
+        "id": "crab",
+        "word": "crab",
+        "art": "crab",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "crab"
+      },
+      {
+        "id": "shell",
+        "word": "shell",
+        "art": "shell",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "shell"
+      },
+      {
+        "id": "whale",
+        "word": "whale",
+        "art": "whale",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "whale"
+      },
+      {
+        "id": "star",
+        "word": "star",
+        "art": "star",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "star"
+      },
+      {
+        "id": "ship",
+        "word": "ship",
+        "art": "ship",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ship"
+      },
+      {
+        "id": "net",
+        "word": "net",
+        "art": "net",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "net"
+      },
+      {
+        "id": "ring",
+        "word": "ring",
+        "art": "ring",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ring"
+      },
+      {
+        "id": "coin",
+        "word": "coin",
+        "art": "coin",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "coin"
+      },
+      {
+        "id": "box",
+        "word": "box",
+        "art": "box",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "box"
+      }
+    ]
+  },
+  {
+    "id": "forest",
+    "name": "Forest",
+    "background": "forest",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.101,
+        "y": 0.342,
+        "size": 0.161
+      },
+      {
+        "x": 0.37,
+        "y": 0.38,
+        "size": 0.184
+      },
+      {
+        "x": 0.653,
+        "y": 0.337,
+        "size": 0.182
+      },
+      {
+        "x": 0.854,
+        "y": 0.382,
+        "size": 0.167
+      },
+      {
+        "x": 0.13,
+        "y": 0.587,
+        "size": 0.183
+      },
+      {
+        "x": 0.362,
+        "y": 0.622,
+        "size": 0.18
+      },
+      {
+        "x": 0.647,
+        "y": 0.609,
+        "size": 0.173
+      },
+      {
+        "x": 0.891,
+        "y": 0.618,
+        "size": 0.173
+      },
+      {
+        "x": 0.129,
+        "y": 0.869,
+        "size": 0.163
+      },
+      {
+        "x": 0.364,
+        "y": 0.885,
+        "size": 0.186
+      },
+      {
+        "x": 0.632,
+        "y": 0.884,
+        "size": 0.164
+      },
+      {
+        "x": 0.899,
+        "y": 0.84,
+        "size": 0.168
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "tree",
+        "word": "tree",
+        "art": "tree",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tree"
+      },
+      {
+        "id": "leaf",
+        "word": "leaf",
+        "art": "leaf",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "leaf"
+      },
+      {
+        "id": "fox",
+        "word": "fox",
+        "art": "fox",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "fox"
+      },
+      {
+        "id": "rabbit",
+        "word": "rabbit",
+        "art": "rabbit",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "rabbit"
+      },
+      {
+        "id": "monkey",
+        "word": "monkey",
+        "art": "monkey",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "monkey"
+      },
+      {
+        "id": "frog",
+        "word": "frog",
+        "art": "frog",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "frog"
+      },
+      {
+        "id": "insect",
+        "word": "insect",
+        "art": "insect",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "insect"
+      },
+      {
+        "id": "butterfly",
+        "word": "butterfly",
+        "art": "butterfly",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "butterfly"
+      },
+      {
+        "id": "web",
+        "word": "web",
+        "art": "web",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "web"
+      },
+      {
+        "id": "flower",
+        "word": "flower",
+        "art": "flower",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "flower"
+      },
+      {
+        "id": "nut",
+        "word": "nut",
+        "art": "nut",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "nut"
+      },
+      {
+        "id": "ant",
+        "word": "ant",
+        "art": "ant",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ant"
+      },
+      {
+        "id": "moon",
+        "word": "moon",
+        "art": "moon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "moon"
+      }
+    ]
+  },
+  {
+    "id": "supermarket",
+    "name": "Supermarket",
+    "background": "supermarket",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.115,
+        "y": 0.338,
+        "size": 0.181
+      },
+      {
+        "x": 0.35,
+        "y": 0.347,
+        "size": 0.183
+      },
+      {
+        "x": 0.617,
+        "y": 0.373,
+        "size": 0.179
+      },
+      {
+        "x": 0.88,
+        "y": 0.337,
+        "size": 0.182
+      },
+      {
+        "x": 0.117,
+        "y": 0.608,
+        "size": 0.174
+      },
+      {
+        "x": 0.388,
+        "y": 0.609,
+        "size": 0.167
+      },
+      {
+        "x": 0.611,
+        "y": 0.61,
+        "size": 0.175
+      },
+      {
+        "x": 0.87,
+        "y": 0.631,
+        "size": 0.179
+      },
+      {
+        "x": 0.143,
+        "y": 0.844,
+        "size": 0.162
+      },
+      {
+        "x": 0.371,
+        "y": 0.869,
+        "size": 0.167
+      },
+      {
+        "x": 0.649,
+        "y": 0.878,
+        "size": 0.176
+      },
+      {
+        "x": 0.885,
+        "y": 0.84,
+        "size": 0.171
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "apple",
+        "word": "apple",
+        "art": "apple",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "apple"
+      },
+      {
+        "id": "banana",
+        "word": "banana",
+        "art": "banana",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "banana"
+      },
+      {
+        "id": "orange",
+        "word": "orange",
+        "art": "orange",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "orange"
+      },
+      {
+        "id": "grapes",
+        "word": "grapes",
+        "art": "grapes",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "grapes"
+      },
+      {
+        "id": "jam",
+        "word": "jam",
+        "art": "jam",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "jam"
+      },
+      {
+        "id": "egg",
+        "word": "egg",
+        "art": "egg",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "egg"
+      },
+      {
+        "id": "nut",
+        "word": "nut",
+        "art": "nut",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "nut"
+      },
+      {
+        "id": "tomato",
+        "word": "tomato",
+        "art": "tomato",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tomato"
+      },
+      {
+        "id": "carrot",
+        "word": "carrot",
+        "art": "carrot",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "carrot"
+      },
+      {
+        "id": "lemon",
+        "word": "lemon",
+        "art": "lemon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "lemon"
+      },
+      {
+        "id": "cup",
+        "word": "cup",
+        "art": "cup",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "cup"
+      },
+      {
+        "id": "spoon",
+        "word": "spoon",
+        "art": "spoon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "spoon"
+      },
+      {
+        "id": "bag",
+        "word": "bag",
+        "art": "bag",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bag"
+      },
+      {
+        "id": "coin",
+        "word": "coin",
+        "art": "coin",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "coin"
+      },
+      {
+        "id": "watermelon",
+        "word": "watermelon",
+        "art": "watermelon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "watermelon"
+      }
+    ]
+  },
+  {
+    "id": "village",
+    "name": "Village",
+    "background": "village",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.129,
+        "y": 0.383,
+        "size": 0.17
+      },
+      {
+        "x": 0.39,
+        "y": 0.364,
+        "size": 0.181
+      },
+      {
+        "x": 0.641,
+        "y": 0.36,
+        "size": 0.176
+      },
+      {
+        "x": 0.847,
+        "y": 0.341,
+        "size": 0.166
+      },
+      {
+        "x": 0.104,
+        "y": 0.63,
+        "size": 0.164
+      },
+      {
+        "x": 0.355,
+        "y": 0.596,
+        "size": 0.184
+      },
+      {
+        "x": 0.635,
+        "y": 0.611,
+        "size": 0.176
+      },
+      {
+        "x": 0.85,
+        "y": 0.595,
+        "size": 0.184
+      },
+      {
+        "x": 0.157,
+        "y": 0.869,
+        "size": 0.161
+      },
+      {
+        "x": 0.377,
+        "y": 0.854,
+        "size": 0.178
+      },
+      {
+        "x": 0.606,
+        "y": 0.871,
+        "size": 0.188
+      },
+      {
+        "x": 0.871,
+        "y": 0.841,
+        "size": 0.175
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "goat",
+        "word": "goat",
+        "art": "goat",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "goat"
+      },
+      {
+        "id": "hen",
+        "word": "hen",
+        "art": "hen",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "hen"
+      },
+      {
+        "id": "dog",
+        "word": "dog",
+        "art": "dog",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "dog"
+      },
+      {
+        "id": "cat",
+        "word": "cat",
+        "art": "cat",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "cat"
+      },
+      {
+        "id": "tree",
+        "word": "tree",
+        "art": "tree",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "tree"
+      },
+      {
+        "id": "bucket",
+        "word": "bucket",
+        "art": "bucket",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bucket"
+      },
+      {
+        "id": "broom",
+        "word": "broom",
+        "art": "broom",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "broom"
+      },
+      {
+        "id": "mango",
+        "word": "mango",
+        "art": "mango",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "mango"
+      },
+      {
+        "id": "yam",
+        "word": "yam",
+        "art": "yam",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "yam"
+      },
+      {
+        "id": "bus",
+        "word": "bus",
+        "art": "bus",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bus"
+      },
+      {
+        "id": "van",
+        "word": "van",
+        "art": "van",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "van"
+      },
+      {
+        "id": "car",
+        "word": "car",
+        "art": "car",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "car"
+      },
+      {
+        "id": "drum",
+        "word": "drum",
+        "art": "drum",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "drum"
+      },
+      {
+        "id": "sun",
+        "word": "sun",
+        "art": "sun",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "sun"
+      },
+      {
+        "id": "window",
+        "word": "window",
+        "art": "window",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "window"
+      }
+    ]
+  },
+  {
+    "id": "beach",
+    "name": "Beach",
+    "background": "beach",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.143,
+        "y": 0.379,
+        "size": 0.16
+      },
+      {
+        "x": 0.37,
+        "y": 0.381,
+        "size": 0.18
+      },
+      {
+        "x": 0.605,
+        "y": 0.346,
+        "size": 0.173
+      },
+      {
+        "x": 0.873,
+        "y": 0.346,
+        "size": 0.18
+      },
+      {
+        "x": 0.151,
+        "y": 0.601,
+        "size": 0.185
+      },
+      {
+        "x": 0.381,
+        "y": 0.633,
+        "size": 0.17
+      },
+      {
+        "x": 0.599,
+        "y": 0.612,
+        "size": 0.177
+      },
+      {
+        "x": 0.89,
+        "y": 0.609,
+        "size": 0.19
+      },
+      {
+        "x": 0.111,
+        "y": 0.844,
+        "size": 0.189
+      },
+      {
+        "x": 0.383,
+        "y": 0.839,
+        "size": 0.189
+      },
+      {
+        "x": 0.624,
+        "y": 0.865,
+        "size": 0.171
+      },
+      {
+        "x": 0.857,
+        "y": 0.842,
+        "size": 0.178
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "crab",
+        "word": "crab",
+        "art": "crab",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "crab"
+      },
+      {
+        "id": "shell",
+        "word": "shell",
+        "art": "shell",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "shell"
+      },
+      {
+        "id": "fish",
+        "word": "fish",
+        "art": "fish",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "fish"
+      },
+      {
+        "id": "ship",
+        "word": "ship",
+        "art": "ship",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ship"
+      },
+      {
+        "id": "sun",
+        "word": "sun",
+        "art": "sun",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "sun"
+      },
+      {
+        "id": "umbrella",
+        "word": "umbrella",
+        "art": "umbrella",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "umbrella"
+      },
+      {
+        "id": "ball",
+        "word": "ball",
+        "art": "ball",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ball"
+      },
+      {
+        "id": "bucket",
+        "word": "bucket",
+        "art": "bucket",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "bucket"
+      },
+      {
+        "id": "hat",
+        "word": "hat",
+        "art": "hat",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "hat"
+      },
+      {
+        "id": "coconut",
+        "word": "coconut",
+        "art": "coconut",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "coconut"
+      },
+      {
+        "id": "star",
+        "word": "star",
+        "art": "star",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "star"
+      },
+      {
+        "id": "whale",
+        "word": "whale",
+        "art": "whale",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "whale"
+      },
+      {
+        "id": "net",
+        "word": "net",
+        "art": "net",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "net"
+      }
+    ]
+  },
+  {
+    "id": "space",
+    "name": "Space Station",
+    "background": "space",
+    "stage": {
+      "width": 1600,
+      "height": 1000
+    },
+    "slots": [
+      {
+        "x": 0.157,
+        "y": 0.375,
+        "size": 0.18
+      },
+      {
+        "x": 0.35,
+        "y": 0.347,
+        "size": 0.179
+      },
+      {
+        "x": 0.629,
+        "y": 0.382,
+        "size": 0.17
+      },
+      {
+        "x": 0.9,
+        "y": 0.35,
+        "size": 0.165
+      },
+      {
+        "x": 0.139,
+        "y": 0.623,
+        "size": 0.176
+      },
+      {
+        "x": 0.347,
+        "y": 0.62,
+        "size": 0.187
+      },
+      {
+        "x": 0.623,
+        "y": 0.613,
+        "size": 0.179
+      },
+      {
+        "x": 0.869,
+        "y": 0.622,
+        "size": 0.165
+      },
+      {
+        "x": 0.124,
+        "y": 0.869,
+        "size": 0.188
+      },
+      {
+        "x": 0.389,
+        "y": 0.874,
+        "size": 0.17
+      },
+      {
+        "x": 0.641,
+        "y": 0.858,
+        "size": 0.183
+      },
+      {
+        "x": 0.843,
+        "y": 0.842,
+        "size": 0.181
+      }
+    ],
+    "containers": [
+      {
+        "id": "basket",
+        "art": "basket",
+        "x": 0.5,
+        "y": 0.88,
+        "w": 0.24,
+        "h": 0.2,
+        "label": "basket"
+      },
+      {
+        "id": "left",
+        "art": "child-a",
+        "x": 0.3,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Aminata"
+      },
+      {
+        "id": "right",
+        "art": "child-b",
+        "x": 0.7,
+        "y": 0.86,
+        "w": 0.2,
+        "h": 0.22,
+        "label": "Sorie"
+      }
+    ],
+    "objects": [
+      {
+        "id": "rocket",
+        "word": "rocket",
+        "art": "rocket",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "rocket"
+      },
+      {
+        "id": "planet",
+        "word": "planet",
+        "art": "planet",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "planet"
+      },
+      {
+        "id": "star",
+        "word": "star",
+        "art": "star",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "star"
+      },
+      {
+        "id": "moon",
+        "word": "moon",
+        "art": "moon",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "moon"
+      },
+      {
+        "id": "sun",
+        "word": "sun",
+        "art": "sun",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "sun"
+      },
+      {
+        "id": "helicopter",
+        "word": "helicopter",
+        "art": "helicopter",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "helicopter"
+      },
+      {
+        "id": "clock",
+        "word": "clock",
+        "art": "clock",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "clock"
+      },
+      {
+        "id": "key",
+        "word": "key",
+        "art": "key",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "key"
+      },
+      {
+        "id": "box",
+        "word": "box",
+        "art": "box",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "box"
+      },
+      {
+        "id": "ring",
+        "word": "ring",
+        "art": "ring",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "ring"
+      },
+      {
+        "id": "circle",
+        "word": "circle",
+        "art": "circle",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "circle"
+      },
+      {
+        "id": "square",
+        "word": "square",
+        "art": "square",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "square"
+      },
+      {
+        "id": "triangle",
+        "word": "triangle",
+        "art": "triangle",
+        "hit": 0.5,
+        "animation": "wiggle",
+        "sound": "pop",
+        "a11y": "triangle"
+      }
+    ]
+  }
+]

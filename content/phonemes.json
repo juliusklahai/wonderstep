@@ -1,0 +1,338 @@
+[
+  {
+    "id": "a",
+    "ipa": "æ",
+    "example": "ant",
+    "continuous": true,
+    "say": "short a",
+    "audio": "audio/phonemes/a.mp3"
+  },
+  {
+    "id": "e",
+    "ipa": "ɛ",
+    "example": "egg",
+    "continuous": true,
+    "say": "short e",
+    "audio": "audio/phonemes/e.mp3"
+  },
+  {
+    "id": "i",
+    "ipa": "ɪ",
+    "example": "insect",
+    "continuous": true,
+    "say": "short i",
+    "audio": "audio/phonemes/i.mp3"
+  },
+  {
+    "id": "o",
+    "ipa": "ɒ",
+    "example": "octopus",
+    "continuous": true,
+    "say": "short o",
+    "audio": "audio/phonemes/o.mp3"
+  },
+  {
+    "id": "u",
+    "ipa": "ʌ",
+    "example": "umbrella",
+    "continuous": true,
+    "say": "short u",
+    "audio": "audio/phonemes/u.mp3"
+  },
+  {
+    "id": "b",
+    "ipa": "b",
+    "example": "ball",
+    "continuous": false,
+    "say": "b, as in ball",
+    "audio": "audio/phonemes/b.mp3"
+  },
+  {
+    "id": "k",
+    "ipa": "k",
+    "example": "cat",
+    "continuous": false,
+    "say": "k, as in cat",
+    "audio": "audio/phonemes/k.mp3"
+  },
+  {
+    "id": "d",
+    "ipa": "d",
+    "example": "dog",
+    "continuous": false,
+    "say": "d, as in dog",
+    "audio": "audio/phonemes/d.mp3"
+  },
+  {
+    "id": "f",
+    "ipa": "f",
+    "example": "fish",
+    "continuous": true,
+    "say": "fff",
+    "audio": "audio/phonemes/f.mp3"
+  },
+  {
+    "id": "g",
+    "ipa": "ɡ",
+    "example": "goat",
+    "continuous": false,
+    "say": "g, as in goat",
+    "audio": "audio/phonemes/g.mp3"
+  },
+  {
+    "id": "h",
+    "ipa": "h",
+    "example": "hat",
+    "continuous": false,
+    "say": "hhh",
+    "audio": "audio/phonemes/h.mp3"
+  },
+  {
+    "id": "j",
+    "ipa": "dʒ",
+    "example": "jug",
+    "continuous": false,
+    "say": "j, as in jug",
+    "audio": "audio/phonemes/j.mp3"
+  },
+  {
+    "id": "l",
+    "ipa": "l",
+    "example": "lemon",
+    "continuous": true,
+    "say": "lll",
+    "audio": "audio/phonemes/l.mp3"
+  },
+  {
+    "id": "m",
+    "ipa": "m",
+    "example": "mango",
+    "continuous": true,
+    "say": "mmm",
+    "audio": "audio/phonemes/m.mp3"
+  },
+  {
+    "id": "n",
+    "ipa": "n",
+    "example": "net",
+    "continuous": true,
+    "say": "nnn",
+    "audio": "audio/phonemes/n.mp3"
+  },
+  {
+    "id": "p",
+    "ipa": "p",
+    "example": "pig",
+    "continuous": false,
+    "say": "p, as in pig",
+    "audio": "audio/phonemes/p.mp3"
+  },
+  {
+    "id": "kw",
+    "ipa": "kw",
+    "example": "queen",
+    "continuous": false,
+    "say": "q, as in queen",
+    "audio": "audio/phonemes/kw.mp3"
+  },
+  {
+    "id": "r",
+    "ipa": "r",
+    "example": "ring",
+    "continuous": true,
+    "say": "rrr",
+    "audio": "audio/phonemes/r.mp3"
+  },
+  {
+    "id": "s",
+    "ipa": "s",
+    "example": "sun",
+    "continuous": true,
+    "say": "sss",
+    "audio": "audio/phonemes/s.mp3"
+  },
+  {
+    "id": "t",
+    "ipa": "t",
+    "example": "tree",
+    "continuous": false,
+    "say": "t, as in tree",
+    "audio": "audio/phonemes/t.mp3"
+  },
+  {
+    "id": "v",
+    "ipa": "v",
+    "example": "van",
+    "continuous": true,
+    "say": "vvv",
+    "audio": "audio/phonemes/v.mp3"
+  },
+  {
+    "id": "w",
+    "ipa": "w",
+    "example": "web",
+    "continuous": false,
+    "say": "w, as in web",
+    "audio": "audio/phonemes/w.mp3"
+  },
+  {
+    "id": "ks",
+    "ipa": "ks",
+    "example": "box",
+    "continuous": false,
+    "say": "x, as in box",
+    "audio": "audio/phonemes/ks.mp3"
+  },
+  {
+    "id": "y",
+    "ipa": "j",
+    "example": "yam",
+    "continuous": false,
+    "say": "y, as in yam",
+    "audio": "audio/phonemes/y.mp3"
+  },
+  {
+    "id": "z",
+    "ipa": "z",
+    "example": "zebra",
+    "continuous": true,
+    "say": "zzz",
+    "audio": "audio/phonemes/z.mp3"
+  },
+  {
+    "id": "sh",
+    "ipa": "ʃ",
+    "example": "ship",
+    "continuous": true,
+    "say": "shhh",
+    "audio": "audio/phonemes/sh.mp3"
+  },
+  {
+    "id": "ch",
+    "ipa": "tʃ",
+    "example": "chair",
+    "continuous": false,
+    "say": "ch, as in chair",
+    "audio": "audio/phonemes/ch.mp3"
+  },
+  {
+    "id": "th",
+    "ipa": "θ",
+    "example": "thumb",
+    "continuous": true,
+    "say": "thhh",
+    "audio": "audio/phonemes/th.mp3"
+  },
+  {
+    "id": "wh",
+    "ipa": "w",
+    "example": "whale",
+    "continuous": false,
+    "say": "wh, as in whale",
+    "audio": "audio/phonemes/wh.mp3"
+  },
+  {
+    "id": "ng",
+    "ipa": "ŋ",
+    "example": "ring",
+    "continuous": true,
+    "say": "nng",
+    "audio": "audio/phonemes/ng.mp3"
+  },
+  {
+    "id": "ai",
+    "ipa": "eɪ",
+    "example": "rain",
+    "continuous": true,
+    "say": "ay",
+    "audio": "audio/phonemes/ai.mp3"
+  },
+  {
+    "id": "ee",
+    "ipa": "iː",
+    "example": "tree",
+    "continuous": true,
+    "say": "ee",
+    "audio": "audio/phonemes/ee.mp3"
+  },
+  {
+    "id": "igh",
+    "ipa": "aɪ",
+    "example": "kite",
+    "continuous": true,
+    "say": "eye",
+    "audio": "audio/phonemes/igh.mp3"
+  },
+  {
+    "id": "oa",
+    "ipa": "əʊ",
+    "example": "goat",
+    "continuous": true,
+    "say": "oh",
+    "audio": "audio/phonemes/oa.mp3"
+  },
+  {
+    "id": "oo",
+    "ipa": "uː",
+    "example": "moon",
+    "continuous": true,
+    "say": "oo",
+    "audio": "audio/phonemes/oo.mp3"
+  },
+  {
+    "id": "ar",
+    "ipa": "ɑː",
+    "example": "star",
+    "continuous": true,
+    "say": "ar",
+    "audio": "audio/phonemes/ar.mp3"
+  },
+  {
+    "id": "or",
+    "ipa": "ɔː",
+    "example": "fork",
+    "continuous": true,
+    "say": "or",
+    "audio": "audio/phonemes/or.mp3"
+  },
+  {
+    "id": "ow",
+    "ipa": "aʊ",
+    "example": "cow",
+    "continuous": true,
+    "say": "ow",
+    "audio": "audio/phonemes/ow.mp3"
+  },
+  {
+    "id": "er",
+    "ipa": "ə",
+    "example": "ruler",
+    "continuous": true,
+    "say": "er",
+    "audio": "audio/phonemes/er.mp3"
+  },
+  {
+    "id": "oi",
+    "ipa": "ɔɪ",
+    "example": "coin",
+    "continuous": true,
+    "say": "oy",
+    "audio": "audio/phonemes/oi.mp3"
+  },
+  {
+    "id": "air",
+    "ipa": "eə",
+    "example": "chair",
+    "continuous": true,
+    "say": "air",
+    "audio": "audio/phonemes/air.mp3"
+  },
+  {
+    "id": "ue",
+    "ipa": "juː",
+    "example": "ruler",
+    "continuous": true,
+    "say": "you",
+    "audio": "audio/phonemes/ue.mp3"
+  }
+]

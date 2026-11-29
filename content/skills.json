@@ -1,0 +1,2191 @@
+[
+  {
+    "id": "letter.upper.a",
+    "area": "alphabet",
+    "label": "Recognise A",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.a",
+    "area": "alphabet",
+    "label": "Recognise a",
+    "prereqs": [
+      "letter.upper.a"
+    ]
+  },
+  {
+    "id": "letter.sound.a",
+    "area": "phonics",
+    "label": "Sound of a",
+    "prereqs": [
+      "letter.lower.a"
+    ]
+  },
+  {
+    "id": "letter.trace.a",
+    "area": "alphabet",
+    "label": "Write a",
+    "prereqs": [
+      "letter.lower.a"
+    ]
+  },
+  {
+    "id": "letter.upper.b",
+    "area": "alphabet",
+    "label": "Recognise B",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.b",
+    "area": "alphabet",
+    "label": "Recognise b",
+    "prereqs": [
+      "letter.upper.b"
+    ]
+  },
+  {
+    "id": "letter.sound.b",
+    "area": "phonics",
+    "label": "Sound of b",
+    "prereqs": [
+      "letter.lower.b"
+    ]
+  },
+  {
+    "id": "letter.trace.b",
+    "area": "alphabet",
+    "label": "Write b",
+    "prereqs": [
+      "letter.lower.b"
+    ]
+  },
+  {
+    "id": "letter.upper.c",
+    "area": "alphabet",
+    "label": "Recognise C",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.c",
+    "area": "alphabet",
+    "label": "Recognise c",
+    "prereqs": [
+      "letter.upper.c"
+    ]
+  },
+  {
+    "id": "letter.sound.c",
+    "area": "phonics",
+    "label": "Sound of c",
+    "prereqs": [
+      "letter.lower.c"
+    ]
+  },
+  {
+    "id": "letter.trace.c",
+    "area": "alphabet",
+    "label": "Write c",
+    "prereqs": [
+      "letter.lower.c"
+    ]
+  },
+  {
+    "id": "letter.upper.d",
+    "area": "alphabet",
+    "label": "Recognise D",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.d",
+    "area": "alphabet",
+    "label": "Recognise d",
+    "prereqs": [
+      "letter.upper.d"
+    ]
+  },
+  {
+    "id": "letter.sound.d",
+    "area": "phonics",
+    "label": "Sound of d",
+    "prereqs": [
+      "letter.lower.d"
+    ]
+  },
+  {
+    "id": "letter.trace.d",
+    "area": "alphabet",
+    "label": "Write d",
+    "prereqs": [
+      "letter.lower.d"
+    ]
+  },
+  {
+    "id": "letter.upper.e",
+    "area": "alphabet",
+    "label": "Recognise E",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.e",
+    "area": "alphabet",
+    "label": "Recognise e",
+    "prereqs": [
+      "letter.upper.e"
+    ]
+  },
+  {
+    "id": "letter.sound.e",
+    "area": "phonics",
+    "label": "Sound of e",
+    "prereqs": [
+      "letter.lower.e"
+    ]
+  },
+  {
+    "id": "letter.trace.e",
+    "area": "alphabet",
+    "label": "Write e",
+    "prereqs": [
+      "letter.lower.e"
+    ]
+  },
+  {
+    "id": "letter.upper.f",
+    "area": "alphabet",
+    "label": "Recognise F",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.f",
+    "area": "alphabet",
+    "label": "Recognise f",
+    "prereqs": [
+      "letter.upper.f"
+    ]
+  },
+  {
+    "id": "letter.sound.f",
+    "area": "phonics",
+    "label": "Sound of f",
+    "prereqs": [
+      "letter.lower.f"
+    ]
+  },
+  {
+    "id": "letter.trace.f",
+    "area": "alphabet",
+    "label": "Write f",
+    "prereqs": [
+      "letter.lower.f"
+    ]
+  },
+  {
+    "id": "letter.upper.g",
+    "area": "alphabet",
+    "label": "Recognise G",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.g",
+    "area": "alphabet",
+    "label": "Recognise g",
+    "prereqs": [
+      "letter.upper.g"
+    ]
+  },
+  {
+    "id": "letter.sound.g",
+    "area": "phonics",
+    "label": "Sound of g",
+    "prereqs": [
+      "letter.lower.g"
+    ]
+  },
+  {
+    "id": "letter.trace.g",
+    "area": "alphabet",
+    "label": "Write g",
+    "prereqs": [
+      "letter.lower.g"
+    ]
+  },
+  {
+    "id": "letter.upper.h",
+    "area": "alphabet",
+    "label": "Recognise H",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.h",
+    "area": "alphabet",
+    "label": "Recognise h",
+    "prereqs": [
+      "letter.upper.h"
+    ]
+  },
+  {
+    "id": "letter.sound.h",
+    "area": "phonics",
+    "label": "Sound of h",
+    "prereqs": [
+      "letter.lower.h"
+    ]
+  },
+  {
+    "id": "letter.trace.h",
+    "area": "alphabet",
+    "label": "Write h",
+    "prereqs": [
+      "letter.lower.h"
+    ]
+  },
+  {
+    "id": "letter.upper.i",
+    "area": "alphabet",
+    "label": "Recognise I",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.i",
+    "area": "alphabet",
+    "label": "Recognise i",
+    "prereqs": [
+      "letter.upper.i"
+    ]
+  },
+  {
+    "id": "letter.sound.i",
+    "area": "phonics",
+    "label": "Sound of i",
+    "prereqs": [
+      "letter.lower.i"
+    ]
+  },
+  {
+    "id": "letter.trace.i",
+    "area": "alphabet",
+    "label": "Write i",
+    "prereqs": [
+      "letter.lower.i"
+    ]
+  },
+  {
+    "id": "letter.upper.j",
+    "area": "alphabet",
+    "label": "Recognise J",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.j",
+    "area": "alphabet",
+    "label": "Recognise j",
+    "prereqs": [
+      "letter.upper.j"
+    ]
+  },
+  {
+    "id": "letter.sound.j",
+    "area": "phonics",
+    "label": "Sound of j",
+    "prereqs": [
+      "letter.lower.j"
+    ]
+  },
+  {
+    "id": "letter.trace.j",
+    "area": "alphabet",
+    "label": "Write j",
+    "prereqs": [
+      "letter.lower.j"
+    ]
+  },
+  {
+    "id": "letter.upper.k",
+    "area": "alphabet",
+    "label": "Recognise K",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.k",
+    "area": "alphabet",
+    "label": "Recognise k",
+    "prereqs": [
+      "letter.upper.k"
+    ]
+  },
+  {
+    "id": "letter.sound.k",
+    "area": "phonics",
+    "label": "Sound of k",
+    "prereqs": [
+      "letter.lower.k"
+    ]
+  },
+  {
+    "id": "letter.trace.k",
+    "area": "alphabet",
+    "label": "Write k",
+    "prereqs": [
+      "letter.lower.k"
+    ]
+  },
+  {
+    "id": "letter.upper.l",
+    "area": "alphabet",
+    "label": "Recognise L",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.l",
+    "area": "alphabet",
+    "label": "Recognise l",
+    "prereqs": [
+      "letter.upper.l"
+    ]
+  },
+  {
+    "id": "letter.sound.l",
+    "area": "phonics",
+    "label": "Sound of l",
+    "prereqs": [
+      "letter.lower.l"
+    ]
+  },
+  {
+    "id": "letter.trace.l",
+    "area": "alphabet",
+    "label": "Write l",
+    "prereqs": [
+      "letter.lower.l"
+    ]
+  },
+  {
+    "id": "letter.upper.m",
+    "area": "alphabet",
+    "label": "Recognise M",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.m",
+    "area": "alphabet",
+    "label": "Recognise m",
+    "prereqs": [
+      "letter.upper.m"
+    ]
+  },
+  {
+    "id": "letter.sound.m",
+    "area": "phonics",
+    "label": "Sound of m",
+    "prereqs": [
+      "letter.lower.m"
+    ]
+  },
+  {
+    "id": "letter.trace.m",
+    "area": "alphabet",
+    "label": "Write m",
+    "prereqs": [
+      "letter.lower.m"
+    ]
+  },
+  {
+    "id": "letter.upper.n",
+    "area": "alphabet",
+    "label": "Recognise N",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.n",
+    "area": "alphabet",
+    "label": "Recognise n",
+    "prereqs": [
+      "letter.upper.n"
+    ]
+  },
+  {
+    "id": "letter.sound.n",
+    "area": "phonics",
+    "label": "Sound of n",
+    "prereqs": [
+      "letter.lower.n"
+    ]
+  },
+  {
+    "id": "letter.trace.n",
+    "area": "alphabet",
+    "label": "Write n",
+    "prereqs": [
+      "letter.lower.n"
+    ]
+  },
+  {
+    "id": "letter.upper.o",
+    "area": "alphabet",
+    "label": "Recognise O",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.o",
+    "area": "alphabet",
+    "label": "Recognise o",
+    "prereqs": [
+      "letter.upper.o"
+    ]
+  },
+  {
+    "id": "letter.sound.o",
+    "area": "phonics",
+    "label": "Sound of o",
+    "prereqs": [
+      "letter.lower.o"
+    ]
+  },
+  {
+    "id": "letter.trace.o",
+    "area": "alphabet",
+    "label": "Write o",
+    "prereqs": [
+      "letter.lower.o"
+    ]
+  },
+  {
+    "id": "letter.upper.p",
+    "area": "alphabet",
+    "label": "Recognise P",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.p",
+    "area": "alphabet",
+    "label": "Recognise p",
+    "prereqs": [
+      "letter.upper.p"
+    ]
+  },
+  {
+    "id": "letter.sound.p",
+    "area": "phonics",
+    "label": "Sound of p",
+    "prereqs": [
+      "letter.lower.p"
+    ]
+  },
+  {
+    "id": "letter.trace.p",
+    "area": "alphabet",
+    "label": "Write p",
+    "prereqs": [
+      "letter.lower.p"
+    ]
+  },
+  {
+    "id": "letter.upper.q",
+    "area": "alphabet",
+    "label": "Recognise Q",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.q",
+    "area": "alphabet",
+    "label": "Recognise q",
+    "prereqs": [
+      "letter.upper.q"
+    ]
+  },
+  {
+    "id": "letter.sound.q",
+    "area": "phonics",
+    "label": "Sound of q",
+    "prereqs": [
+      "letter.lower.q"
+    ]
+  },
+  {
+    "id": "letter.trace.q",
+    "area": "alphabet",
+    "label": "Write q",
+    "prereqs": [
+      "letter.lower.q"
+    ]
+  },
+  {
+    "id": "letter.upper.r",
+    "area": "alphabet",
+    "label": "Recognise R",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.r",
+    "area": "alphabet",
+    "label": "Recognise r",
+    "prereqs": [
+      "letter.upper.r"
+    ]
+  },
+  {
+    "id": "letter.sound.r",
+    "area": "phonics",
+    "label": "Sound of r",
+    "prereqs": [
+      "letter.lower.r"
+    ]
+  },
+  {
+    "id": "letter.trace.r",
+    "area": "alphabet",
+    "label": "Write r",
+    "prereqs": [
+      "letter.lower.r"
+    ]
+  },
+  {
+    "id": "letter.upper.s",
+    "area": "alphabet",
+    "label": "Recognise S",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.s",
+    "area": "alphabet",
+    "label": "Recognise s",
+    "prereqs": [
+      "letter.upper.s"
+    ]
+  },
+  {
+    "id": "letter.sound.s",
+    "area": "phonics",
+    "label": "Sound of s",
+    "prereqs": [
+      "letter.lower.s"
+    ]
+  },
+  {
+    "id": "letter.trace.s",
+    "area": "alphabet",
+    "label": "Write s",
+    "prereqs": [
+      "letter.lower.s"
+    ]
+  },
+  {
+    "id": "letter.upper.t",
+    "area": "alphabet",
+    "label": "Recognise T",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.t",
+    "area": "alphabet",
+    "label": "Recognise t",
+    "prereqs": [
+      "letter.upper.t"
+    ]
+  },
+  {
+    "id": "letter.sound.t",
+    "area": "phonics",
+    "label": "Sound of t",
+    "prereqs": [
+      "letter.lower.t"
+    ]
+  },
+  {
+    "id": "letter.trace.t",
+    "area": "alphabet",
+    "label": "Write t",
+    "prereqs": [
+      "letter.lower.t"
+    ]
+  },
+  {
+    "id": "letter.upper.u",
+    "area": "alphabet",
+    "label": "Recognise U",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.u",
+    "area": "alphabet",
+    "label": "Recognise u",
+    "prereqs": [
+      "letter.upper.u"
+    ]
+  },
+  {
+    "id": "letter.sound.u",
+    "area": "phonics",
+    "label": "Sound of u",
+    "prereqs": [
+      "letter.lower.u"
+    ]
+  },
+  {
+    "id": "letter.trace.u",
+    "area": "alphabet",
+    "label": "Write u",
+    "prereqs": [
+      "letter.lower.u"
+    ]
+  },
+  {
+    "id": "letter.upper.v",
+    "area": "alphabet",
+    "label": "Recognise V",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.v",
+    "area": "alphabet",
+    "label": "Recognise v",
+    "prereqs": [
+      "letter.upper.v"
+    ]
+  },
+  {
+    "id": "letter.sound.v",
+    "area": "phonics",
+    "label": "Sound of v",
+    "prereqs": [
+      "letter.lower.v"
+    ]
+  },
+  {
+    "id": "letter.trace.v",
+    "area": "alphabet",
+    "label": "Write v",
+    "prereqs": [
+      "letter.lower.v"
+    ]
+  },
+  {
+    "id": "letter.upper.w",
+    "area": "alphabet",
+    "label": "Recognise W",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.w",
+    "area": "alphabet",
+    "label": "Recognise w",
+    "prereqs": [
+      "letter.upper.w"
+    ]
+  },
+  {
+    "id": "letter.sound.w",
+    "area": "phonics",
+    "label": "Sound of w",
+    "prereqs": [
+      "letter.lower.w"
+    ]
+  },
+  {
+    "id": "letter.trace.w",
+    "area": "alphabet",
+    "label": "Write w",
+    "prereqs": [
+      "letter.lower.w"
+    ]
+  },
+  {
+    "id": "letter.upper.x",
+    "area": "alphabet",
+    "label": "Recognise X",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.x",
+    "area": "alphabet",
+    "label": "Recognise x",
+    "prereqs": [
+      "letter.upper.x"
+    ]
+  },
+  {
+    "id": "letter.sound.x",
+    "area": "phonics",
+    "label": "Sound of x",
+    "prereqs": [
+      "letter.lower.x"
+    ]
+  },
+  {
+    "id": "letter.trace.x",
+    "area": "alphabet",
+    "label": "Write x",
+    "prereqs": [
+      "letter.lower.x"
+    ]
+  },
+  {
+    "id": "letter.upper.y",
+    "area": "alphabet",
+    "label": "Recognise Y",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.y",
+    "area": "alphabet",
+    "label": "Recognise y",
+    "prereqs": [
+      "letter.upper.y"
+    ]
+  },
+  {
+    "id": "letter.sound.y",
+    "area": "phonics",
+    "label": "Sound of y",
+    "prereqs": [
+      "letter.lower.y"
+    ]
+  },
+  {
+    "id": "letter.trace.y",
+    "area": "alphabet",
+    "label": "Write y",
+    "prereqs": [
+      "letter.lower.y"
+    ]
+  },
+  {
+    "id": "letter.upper.z",
+    "area": "alphabet",
+    "label": "Recognise Z",
+    "prereqs": []
+  },
+  {
+    "id": "letter.lower.z",
+    "area": "alphabet",
+    "label": "Recognise z",
+    "prereqs": [
+      "letter.upper.z"
+    ]
+  },
+  {
+    "id": "letter.sound.z",
+    "area": "phonics",
+    "label": "Sound of z",
+    "prereqs": [
+      "letter.lower.z"
+    ]
+  },
+  {
+    "id": "letter.trace.z",
+    "area": "alphabet",
+    "label": "Write z",
+    "prereqs": [
+      "letter.lower.z"
+    ]
+  },
+  {
+    "id": "alphabet.case-match",
+    "area": "alphabet",
+    "label": "Match big and small letters",
+    "prereqs": [
+      "letter.upper.a",
+      "letter.upper.m",
+      "letter.upper.s"
+    ]
+  },
+  {
+    "id": "letter.confusion.b-d",
+    "area": "alphabet",
+    "label": "Tell b and d apart",
+    "prereqs": [
+      "letter.lower.b"
+    ]
+  },
+  {
+    "id": "letter.confusion.p-q",
+    "area": "alphabet",
+    "label": "Tell p and q apart",
+    "prereqs": [
+      "letter.lower.p"
+    ]
+  },
+  {
+    "id": "letter.confusion.m-n",
+    "area": "alphabet",
+    "label": "Tell m and n apart",
+    "prereqs": [
+      "letter.lower.m"
+    ]
+  },
+  {
+    "id": "letter.confusion.i-l",
+    "area": "alphabet",
+    "label": "Tell i and l apart",
+    "prereqs": [
+      "letter.lower.i"
+    ]
+  },
+  {
+    "id": "vowel.identify",
+    "area": "vowels",
+    "label": "Spot vowels",
+    "prereqs": [
+      "letter.lower.a",
+      "letter.lower.e"
+    ]
+  },
+  {
+    "id": "vowel.short.a",
+    "area": "vowels",
+    "label": "Short a sound",
+    "prereqs": [
+      "letter.sound.a"
+    ]
+  },
+  {
+    "id": "vowel.short.e",
+    "area": "vowels",
+    "label": "Short e sound",
+    "prereqs": [
+      "letter.sound.e"
+    ]
+  },
+  {
+    "id": "vowel.short.i",
+    "area": "vowels",
+    "label": "Short i sound",
+    "prereqs": [
+      "letter.sound.i"
+    ]
+  },
+  {
+    "id": "vowel.short.o",
+    "area": "vowels",
+    "label": "Short o sound",
+    "prereqs": [
+      "letter.sound.o"
+    ]
+  },
+  {
+    "id": "vowel.short.u",
+    "area": "vowels",
+    "label": "Short u sound",
+    "prereqs": [
+      "letter.sound.u"
+    ]
+  },
+  {
+    "id": "vowel.long",
+    "area": "vowels",
+    "label": "Long vowel sounds",
+    "prereqs": [
+      "vowel.short.a",
+      "vowel.short.i",
+      "vowel.short.o"
+    ]
+  },
+  {
+    "id": "vowel.missing",
+    "area": "vowels",
+    "label": "Fill in the missing vowel",
+    "prereqs": [
+      "vowel.short.a",
+      "vowel.short.i"
+    ]
+  },
+  {
+    "id": "phonics.begin",
+    "area": "phonics",
+    "label": "Beginning sounds",
+    "prereqs": [
+      "letter.sound.s",
+      "letter.sound.m"
+    ]
+  },
+  {
+    "id": "phonics.end",
+    "area": "phonics",
+    "label": "Ending sounds",
+    "prereqs": [
+      "phonics.begin"
+    ]
+  },
+  {
+    "id": "phonics.middle",
+    "area": "phonics",
+    "label": "Middle sounds",
+    "prereqs": [
+      "phonics.end",
+      "vowel.short.a"
+    ]
+  },
+  {
+    "id": "phonics.blend.cvc",
+    "area": "phonics",
+    "label": "Blend three sounds",
+    "prereqs": [
+      "phonics.begin",
+      "vowel.short.a"
+    ]
+  },
+  {
+    "id": "phonics.segment",
+    "area": "phonics",
+    "label": "Break words into sounds",
+    "prereqs": [
+      "phonics.blend.cvc"
+    ]
+  },
+  {
+    "id": "phonics.digraph",
+    "area": "phonics",
+    "label": "Sounds like sh, ch, th",
+    "prereqs": [
+      "phonics.blend.cvc"
+    ]
+  },
+  {
+    "id": "phonics.blend.cc",
+    "area": "phonics",
+    "label": "Consonant blends",
+    "prereqs": [
+      "phonics.blend.cvc"
+    ]
+  },
+  {
+    "id": "phonics.vowel-team",
+    "area": "phonics",
+    "label": "Vowel teams like ee and oa",
+    "prereqs": [
+      "phonics.digraph"
+    ]
+  },
+  {
+    "id": "syllable.count",
+    "area": "syllables",
+    "label": "Count syllables",
+    "prereqs": [
+      "phonics.begin"
+    ]
+  },
+  {
+    "id": "syllable.build",
+    "area": "syllables",
+    "label": "Build words from syllables",
+    "prereqs": [
+      "syllable.count"
+    ]
+  },
+  {
+    "id": "word.vocab",
+    "area": "words",
+    "label": "Name everyday objects",
+    "prereqs": []
+  },
+  {
+    "id": "word.cvc",
+    "area": "words",
+    "label": "Read three-letter words",
+    "prereqs": [
+      "phonics.blend.cvc"
+    ]
+  },
+  {
+    "id": "word.sight",
+    "area": "words",
+    "label": "Sight words",
+    "prereqs": [
+      "word.cvc"
+    ]
+  },
+  {
+    "id": "word.longer",
+    "area": "words",
+    "label": "Read longer words",
+    "prereqs": [
+      "word.cvc",
+      "phonics.digraph"
+    ]
+  },
+  {
+    "id": "spell.missing",
+    "area": "spelling",
+    "label": "Missing letters",
+    "prereqs": [
+      "phonics.begin"
+    ]
+  },
+  {
+    "id": "spell.cvc",
+    "area": "spelling",
+    "label": "Spell three-letter words",
+    "prereqs": [
+      "phonics.segment"
+    ]
+  },
+  {
+    "id": "spell.longer",
+    "area": "spelling",
+    "label": "Spell longer words",
+    "prereqs": [
+      "spell.cvc",
+      "phonics.digraph"
+    ]
+  },
+  {
+    "id": "spell.correct",
+    "area": "spelling",
+    "label": "Fix wrong spellings",
+    "prereqs": [
+      "spell.cvc"
+    ]
+  },
+  {
+    "id": "read.sentence",
+    "area": "reading",
+    "label": "Read short sentences",
+    "prereqs": [
+      "word.cvc",
+      "word.sight"
+    ]
+  },
+  {
+    "id": "read.build",
+    "area": "reading",
+    "label": "Build sentences",
+    "prereqs": [
+      "read.sentence"
+    ]
+  },
+  {
+    "id": "read.comprehension",
+    "area": "reading",
+    "label": "Understand a story",
+    "prereqs": [
+      "read.sentence"
+    ]
+  },
+  {
+    "id": "read.sequence",
+    "area": "reading",
+    "label": "Put a story in order",
+    "prereqs": [
+      "read.comprehension"
+    ]
+  },
+  {
+    "id": "number.recog.0",
+    "area": "numbers",
+    "label": "Recognise 0",
+    "prereqs": [
+      "number.recog.1"
+    ]
+  },
+  {
+    "id": "number.recog.1",
+    "area": "numbers",
+    "label": "Recognise 1",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.2",
+    "area": "numbers",
+    "label": "Recognise 2",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.3",
+    "area": "numbers",
+    "label": "Recognise 3",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.4",
+    "area": "numbers",
+    "label": "Recognise 4",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.5",
+    "area": "numbers",
+    "label": "Recognise 5",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.6",
+    "area": "numbers",
+    "label": "Recognise 6",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.7",
+    "area": "numbers",
+    "label": "Recognise 7",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.8",
+    "area": "numbers",
+    "label": "Recognise 8",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.9",
+    "area": "numbers",
+    "label": "Recognise 9",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.10",
+    "area": "numbers",
+    "label": "Recognise 10",
+    "prereqs": []
+  },
+  {
+    "id": "number.recog.11",
+    "area": "numbers",
+    "label": "Recognise 11",
+    "prereqs": [
+      "number.recog.1"
+    ]
+  },
+  {
+    "id": "number.recog.12",
+    "area": "numbers",
+    "label": "Recognise 12",
+    "prereqs": [
+      "number.recog.2"
+    ]
+  },
+  {
+    "id": "number.recog.13",
+    "area": "numbers",
+    "label": "Recognise 13",
+    "prereqs": [
+      "number.recog.3"
+    ]
+  },
+  {
+    "id": "number.recog.14",
+    "area": "numbers",
+    "label": "Recognise 14",
+    "prereqs": [
+      "number.recog.4"
+    ]
+  },
+  {
+    "id": "number.recog.15",
+    "area": "numbers",
+    "label": "Recognise 15",
+    "prereqs": [
+      "number.recog.5"
+    ]
+  },
+  {
+    "id": "number.recog.16",
+    "area": "numbers",
+    "label": "Recognise 16",
+    "prereqs": [
+      "number.recog.6"
+    ]
+  },
+  {
+    "id": "number.recog.17",
+    "area": "numbers",
+    "label": "Recognise 17",
+    "prereqs": [
+      "number.recog.7"
+    ]
+  },
+  {
+    "id": "number.recog.18",
+    "area": "numbers",
+    "label": "Recognise 18",
+    "prereqs": [
+      "number.recog.8"
+    ]
+  },
+  {
+    "id": "number.recog.19",
+    "area": "numbers",
+    "label": "Recognise 19",
+    "prereqs": [
+      "number.recog.9"
+    ]
+  },
+  {
+    "id": "number.recog.20",
+    "area": "numbers",
+    "label": "Recognise 20",
+    "prereqs": [
+      "number.recog.10"
+    ]
+  },
+  {
+    "id": "number.trace.0",
+    "area": "numbers",
+    "label": "Write 0",
+    "prereqs": [
+      "number.recog.0"
+    ]
+  },
+  {
+    "id": "number.trace.1",
+    "area": "numbers",
+    "label": "Write 1",
+    "prereqs": [
+      "number.recog.1"
+    ]
+  },
+  {
+    "id": "number.trace.2",
+    "area": "numbers",
+    "label": "Write 2",
+    "prereqs": [
+      "number.recog.2"
+    ]
+  },
+  {
+    "id": "number.trace.3",
+    "area": "numbers",
+    "label": "Write 3",
+    "prereqs": [
+      "number.recog.3"
+    ]
+  },
+  {
+    "id": "number.trace.4",
+    "area": "numbers",
+    "label": "Write 4",
+    "prereqs": [
+      "number.recog.4"
+    ]
+  },
+  {
+    "id": "number.trace.5",
+    "area": "numbers",
+    "label": "Write 5",
+    "prereqs": [
+      "number.recog.5"
+    ]
+  },
+  {
+    "id": "number.trace.6",
+    "area": "numbers",
+    "label": "Write 6",
+    "prereqs": [
+      "number.recog.6"
+    ]
+  },
+  {
+    "id": "number.trace.7",
+    "area": "numbers",
+    "label": "Write 7",
+    "prereqs": [
+      "number.recog.7"
+    ]
+  },
+  {
+    "id": "number.trace.8",
+    "area": "numbers",
+    "label": "Write 8",
+    "prereqs": [
+      "number.recog.8"
+    ]
+  },
+  {
+    "id": "number.trace.9",
+    "area": "numbers",
+    "label": "Write 9",
+    "prereqs": [
+      "number.recog.9"
+    ]
+  },
+  {
+    "id": "number.confusion.6-9",
+    "area": "numbers",
+    "label": "Tell 6 and 9 apart",
+    "prereqs": [
+      "number.recog.6",
+      "number.recog.9"
+    ]
+  },
+  {
+    "id": "number.confusion.12-21",
+    "area": "numbers",
+    "label": "Tell 12 and 21 apart",
+    "prereqs": [
+      "number.recog.12"
+    ]
+  },
+  {
+    "id": "number.sequence",
+    "area": "numbers",
+    "label": "Number order",
+    "prereqs": [
+      "number.recog.5"
+    ]
+  },
+  {
+    "id": "number.compare",
+    "area": "numbers",
+    "label": "More, less and equal",
+    "prereqs": [
+      "count.10"
+    ]
+  },
+  {
+    "id": "number.odd-even",
+    "area": "numbers",
+    "label": "Odd and even",
+    "prereqs": [
+      "count.20"
+    ]
+  },
+  {
+    "id": "number.place-value",
+    "area": "numbers",
+    "label": "Tens and ones",
+    "prereqs": [
+      "number.recog.20"
+    ]
+  },
+  {
+    "id": "number.skip",
+    "area": "numbers",
+    "label": "Skip counting",
+    "prereqs": [
+      "number.sequence"
+    ]
+  },
+  {
+    "id": "count.5",
+    "area": "counting",
+    "label": "Count to 5",
+    "prereqs": []
+  },
+  {
+    "id": "count.10",
+    "area": "counting",
+    "label": "Count to 10",
+    "prereqs": [
+      "count.5"
+    ]
+  },
+  {
+    "id": "count.20",
+    "area": "counting",
+    "label": "Count to 20",
+    "prereqs": [
+      "count.10"
+    ]
+  },
+  {
+    "id": "math.add.5",
+    "area": "maths",
+    "label": "Add within 5",
+    "prereqs": [
+      "count.5"
+    ]
+  },
+  {
+    "id": "math.add.10",
+    "area": "maths",
+    "label": "Add within 10",
+    "prereqs": [
+      "math.add.5",
+      "count.10"
+    ]
+  },
+  {
+    "id": "math.sub.5",
+    "area": "maths",
+    "label": "Take away within 5",
+    "prereqs": [
+      "count.5"
+    ]
+  },
+  {
+    "id": "math.sub.10",
+    "area": "maths",
+    "label": "Take away within 10",
+    "prereqs": [
+      "math.sub.5"
+    ]
+  },
+  {
+    "id": "math.bonds.10",
+    "area": "maths",
+    "label": "Number bonds to 10",
+    "prereqs": [
+      "math.add.10"
+    ]
+  },
+  {
+    "id": "math.mult",
+    "area": "maths",
+    "label": "Equal groups",
+    "prereqs": [
+      "math.add.10"
+    ]
+  },
+  {
+    "id": "math.share",
+    "area": "maths",
+    "label": "Sharing equally",
+    "prereqs": [
+      "count.10"
+    ]
+  },
+  {
+    "id": "math.fractions",
+    "area": "maths",
+    "label": "Halves and quarters",
+    "prereqs": [
+      "math.share"
+    ]
+  },
+  {
+    "id": "math.shapes",
+    "area": "maths",
+    "label": "Shapes",
+    "prereqs": []
+  },
+  {
+    "id": "math.patterns",
+    "area": "maths",
+    "label": "Patterns",
+    "prereqs": [
+      "math.shapes"
+    ]
+  },
+  {
+    "id": "math.money",
+    "area": "maths",
+    "label": "Money",
+    "prereqs": [
+      "count.10"
+    ]
+  },
+  {
+    "id": "math.time",
+    "area": "maths",
+    "label": "Telling time",
+    "prereqs": [
+      "number.recog.12"
+    ]
+  },
+  {
+    "id": "math.measure",
+    "area": "maths",
+    "label": "Longer and shorter",
+    "prereqs": [
+      "number.compare"
+    ]
+  },
+  {
+    "id": "math.word-problems",
+    "area": "maths",
+    "label": "Story problems",
+    "prereqs": [
+      "math.add.10",
+      "math.sub.10"
+    ]
+  },
+  {
+    "id": "word.ant",
+    "area": "words",
+    "label": "ant",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.apple",
+    "area": "words",
+    "label": "apple",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.bag",
+    "area": "words",
+    "label": "bag",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.ball",
+    "area": "words",
+    "label": "ball",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.banana",
+    "area": "words",
+    "label": "banana",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.bed",
+    "area": "words",
+    "label": "bed",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.book",
+    "area": "words",
+    "label": "book",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.box",
+    "area": "words",
+    "label": "box",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.broom",
+    "area": "words",
+    "label": "broom",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.bucket",
+    "area": "words",
+    "label": "bucket",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.bus",
+    "area": "words",
+    "label": "bus",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.butterfly",
+    "area": "words",
+    "label": "butterfly",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.cap",
+    "area": "words",
+    "label": "cap",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.car",
+    "area": "words",
+    "label": "car",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.carrot",
+    "area": "words",
+    "label": "carrot",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.cat",
+    "area": "words",
+    "label": "cat",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.caterpillar",
+    "area": "words",
+    "label": "caterpillar",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.chair",
+    "area": "words",
+    "label": "chair",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.chick",
+    "area": "words",
+    "label": "chick",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.circle",
+    "area": "words",
+    "label": "circle",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.clock",
+    "area": "words",
+    "label": "clock",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.coconut",
+    "area": "words",
+    "label": "coconut",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.coin",
+    "area": "words",
+    "label": "coin",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.corn",
+    "area": "words",
+    "label": "corn",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.crab",
+    "area": "words",
+    "label": "crab",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.crayon",
+    "area": "words",
+    "label": "crayon",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.cup",
+    "area": "words",
+    "label": "cup",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.desk",
+    "area": "words",
+    "label": "desk",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.dog",
+    "area": "words",
+    "label": "dog",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.doll",
+    "area": "words",
+    "label": "doll",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.dress",
+    "area": "words",
+    "label": "dress",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.drum",
+    "area": "words",
+    "label": "drum",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.duck",
+    "area": "words",
+    "label": "duck",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.egg",
+    "area": "words",
+    "label": "egg",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.elephant",
+    "area": "words",
+    "label": "elephant",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.fan",
+    "area": "words",
+    "label": "fan",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.fish",
+    "area": "words",
+    "label": "fish",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.flower",
+    "area": "words",
+    "label": "flower",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.fork",
+    "area": "words",
+    "label": "fork",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.fox",
+    "area": "words",
+    "label": "fox",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.frog",
+    "area": "words",
+    "label": "frog",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.goat",
+    "area": "words",
+    "label": "goat",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.grapes",
+    "area": "words",
+    "label": "grapes",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.hand",
+    "area": "words",
+    "label": "hand",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.hat",
+    "area": "words",
+    "label": "hat",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.helicopter",
+    "area": "words",
+    "label": "helicopter",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.hen",
+    "area": "words",
+    "label": "hen",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.insect",
+    "area": "words",
+    "label": "insect",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.jam",
+    "area": "words",
+    "label": "jam",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.jug",
+    "area": "words",
+    "label": "jug",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.key",
+    "area": "words",
+    "label": "key",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.kite",
+    "area": "words",
+    "label": "kite",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.lamp",
+    "area": "words",
+    "label": "lamp",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.leaf",
+    "area": "words",
+    "label": "leaf",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.leg",
+    "area": "words",
+    "label": "leg",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.lemon",
+    "area": "words",
+    "label": "lemon",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.lion",
+    "area": "words",
+    "label": "lion",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.mango",
+    "area": "words",
+    "label": "mango",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.monkey",
+    "area": "words",
+    "label": "monkey",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.moon",
+    "area": "words",
+    "label": "moon",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.mug",
+    "area": "words",
+    "label": "mug",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.net",
+    "area": "words",
+    "label": "net",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.nut",
+    "area": "words",
+    "label": "nut",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.octopus",
+    "area": "words",
+    "label": "octopus",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.orange",
+    "area": "words",
+    "label": "orange",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.pen",
+    "area": "words",
+    "label": "pen",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.pencil",
+    "area": "words",
+    "label": "pencil",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.pig",
+    "area": "words",
+    "label": "pig",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.pineapple",
+    "area": "words",
+    "label": "pineapple",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.planet",
+    "area": "words",
+    "label": "planet",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.pot",
+    "area": "words",
+    "label": "pot",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.queen",
+    "area": "words",
+    "label": "queen",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.rabbit",
+    "area": "words",
+    "label": "rabbit",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.ring",
+    "area": "words",
+    "label": "ring",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.rocket",
+    "area": "words",
+    "label": "rocket",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.ruler",
+    "area": "words",
+    "label": "ruler",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.shell",
+    "area": "words",
+    "label": "shell",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.ship",
+    "area": "words",
+    "label": "ship",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.shoe",
+    "area": "words",
+    "label": "shoe",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.sock",
+    "area": "words",
+    "label": "sock",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.spoon",
+    "area": "words",
+    "label": "spoon",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.square",
+    "area": "words",
+    "label": "square",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.star",
+    "area": "words",
+    "label": "star",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.sun",
+    "area": "words",
+    "label": "sun",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.table",
+    "area": "words",
+    "label": "table",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.thumb",
+    "area": "words",
+    "label": "thumb",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.tomato",
+    "area": "words",
+    "label": "tomato",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.tree",
+    "area": "words",
+    "label": "tree",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.triangle",
+    "area": "words",
+    "label": "triangle",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.umbrella",
+    "area": "words",
+    "label": "umbrella",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.van",
+    "area": "words",
+    "label": "van",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.watermelon",
+    "area": "words",
+    "label": "watermelon",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.web",
+    "area": "words",
+    "label": "web",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.whale",
+    "area": "words",
+    "label": "whale",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.wheel",
+    "area": "words",
+    "label": "wheel",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.window",
+    "area": "words",
+    "label": "window",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.yam",
+    "area": "words",
+    "label": "yam",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.yoyo",
+    "area": "words",
+    "label": "yoyo",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.zebra",
+    "area": "words",
+    "label": "zebra",
+    "prereqs": [],
+    "hidden": true
+  },
+  {
+    "id": "word.zip",
+    "area": "words",
+    "label": "zip",
+    "prereqs": [],
+    "hidden": true
+  }
+]

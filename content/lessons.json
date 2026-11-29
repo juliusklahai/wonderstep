@@ -1,0 +1,8872 @@
+[
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [],
+    "id": "alpha-s-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet S s",
+    "objective": "Know the name, shape and sound of S and s.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "s"
+    },
+    "targetSkills": [
+      "letter.upper.s",
+      "letter.lower.s"
+    ],
+    "audio": "This is S. Little s."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.s"
+    ],
+    "id": "alpha-s-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "S balloons",
+    "objective": "Find s among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "s",
+      "mixCase": false
+    },
+    "targetSkills": [
+      "letter.lower.s",
+      "letter.upper.s"
+    ],
+    "audio": "Pop every balloon with S."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.s"
+    ],
+    "id": "alpha-s-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write s",
+    "objective": "Form the letter s with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "s"
+    },
+    "targetSkills": [
+      "letter.trace.s"
+    ],
+    "audio": "Trace the letter s."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.s"
+    ],
+    "id": "alpha-s-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "S treasure hunt",
+    "objective": "Find objects whose names begin with s.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "s"
+    },
+    "targetSkills": [
+      "letter.sound.s"
+    ],
+    "audio": "Find something that begins with S."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.s"
+    ],
+    "id": "alpha-a-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet A a",
+    "objective": "Know the name, shape and sound of A and a.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "a"
+    },
+    "targetSkills": [
+      "letter.upper.a",
+      "letter.lower.a"
+    ],
+    "audio": "This is A. Little a."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.a"
+    ],
+    "id": "alpha-a-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "A balloons",
+    "objective": "Find a among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "a",
+      "mixCase": false
+    },
+    "targetSkills": [
+      "letter.lower.a",
+      "letter.upper.a"
+    ],
+    "audio": "Pop every balloon with A."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.a"
+    ],
+    "id": "alpha-a-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write a",
+    "objective": "Form the letter a with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "a"
+    },
+    "targetSkills": [
+      "letter.trace.a"
+    ],
+    "audio": "Trace the letter a."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.a"
+    ],
+    "id": "alpha-a-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "A treasure hunt",
+    "objective": "Find objects whose names begin with a.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "a"
+    },
+    "targetSkills": [
+      "letter.sound.a"
+    ],
+    "audio": "Find something that begins with A."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.a"
+    ],
+    "id": "alpha-m-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet M m",
+    "objective": "Know the name, shape and sound of M and m.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "m"
+    },
+    "targetSkills": [
+      "letter.upper.m",
+      "letter.lower.m"
+    ],
+    "audio": "This is M. Little m."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.m"
+    ],
+    "id": "alpha-m-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "M balloons",
+    "objective": "Find m among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "m",
+      "mixCase": false
+    },
+    "targetSkills": [
+      "letter.lower.m",
+      "letter.upper.m"
+    ],
+    "audio": "Pop every balloon with M."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.m"
+    ],
+    "id": "alpha-m-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write m",
+    "objective": "Form the letter m with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "m"
+    },
+    "targetSkills": [
+      "letter.trace.m"
+    ],
+    "audio": "Trace the letter m."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.m"
+    ],
+    "id": "alpha-m-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "M treasure hunt",
+    "objective": "Find objects whose names begin with m.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "m"
+    },
+    "targetSkills": [
+      "letter.sound.m"
+    ],
+    "audio": "Find something that begins with M."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.m"
+    ],
+    "id": "alpha-t-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet T t",
+    "objective": "Know the name, shape and sound of T and t.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "t"
+    },
+    "targetSkills": [
+      "letter.upper.t",
+      "letter.lower.t"
+    ],
+    "audio": "This is T. Little t."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.t"
+    ],
+    "id": "alpha-t-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "T balloons",
+    "objective": "Find t among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "t",
+      "mixCase": false
+    },
+    "targetSkills": [
+      "letter.lower.t",
+      "letter.upper.t"
+    ],
+    "audio": "Pop every balloon with T."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.t"
+    ],
+    "id": "alpha-t-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write t",
+    "objective": "Form the letter t with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "t"
+    },
+    "targetSkills": [
+      "letter.trace.t"
+    ],
+    "audio": "Trace the letter t."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.t"
+    ],
+    "id": "alpha-t-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "T treasure hunt",
+    "objective": "Find objects whose names begin with t.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "t"
+    },
+    "targetSkills": [
+      "letter.sound.t"
+    ],
+    "audio": "Find something that begins with T."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.t"
+    ],
+    "id": "alpha-i-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet I i",
+    "objective": "Know the name, shape and sound of I and i.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "i"
+    },
+    "targetSkills": [
+      "letter.upper.i",
+      "letter.lower.i"
+    ],
+    "audio": "This is I. Little i."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.i"
+    ],
+    "id": "alpha-i-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "I balloons",
+    "objective": "Find i among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "i",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.i",
+      "letter.upper.i"
+    ],
+    "audio": "Pop every balloon with I."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.i"
+    ],
+    "id": "alpha-i-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write i",
+    "objective": "Form the letter i with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "i"
+    },
+    "targetSkills": [
+      "letter.trace.i"
+    ],
+    "audio": "Trace the letter i."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.i"
+    ],
+    "id": "alpha-i-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "I treasure hunt",
+    "objective": "Find objects whose names begin with i.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "i"
+    },
+    "targetSkills": [
+      "letter.sound.i"
+    ],
+    "audio": "Find something that begins with I."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.i"
+    ],
+    "id": "alpha-p-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet P p",
+    "objective": "Know the name, shape and sound of P and p.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "p"
+    },
+    "targetSkills": [
+      "letter.upper.p",
+      "letter.lower.p"
+    ],
+    "audio": "This is P. Little p."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.p"
+    ],
+    "id": "alpha-p-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "P balloons",
+    "objective": "Find p among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "p",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.p",
+      "letter.upper.p"
+    ],
+    "audio": "Pop every balloon with P."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.p"
+    ],
+    "id": "alpha-p-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write p",
+    "objective": "Form the letter p with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "p"
+    },
+    "targetSkills": [
+      "letter.trace.p"
+    ],
+    "audio": "Trace the letter p."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.p"
+    ],
+    "id": "alpha-p-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "P treasure hunt",
+    "objective": "Find objects whose names begin with p.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "p"
+    },
+    "targetSkills": [
+      "letter.sound.p"
+    ],
+    "audio": "Find something that begins with P."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.p"
+    ],
+    "id": "alpha-n-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet N n",
+    "objective": "Know the name, shape and sound of N and n.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "n"
+    },
+    "targetSkills": [
+      "letter.upper.n",
+      "letter.lower.n"
+    ],
+    "audio": "This is N. Little n."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.n"
+    ],
+    "id": "alpha-n-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "N balloons",
+    "objective": "Find n among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "n",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.n",
+      "letter.upper.n"
+    ],
+    "audio": "Pop every balloon with N."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.n"
+    ],
+    "id": "alpha-n-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write n",
+    "objective": "Form the letter n with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "n"
+    },
+    "targetSkills": [
+      "letter.trace.n"
+    ],
+    "audio": "Trace the letter n."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.n"
+    ],
+    "id": "alpha-n-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "N treasure hunt",
+    "objective": "Find objects whose names begin with n.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "n"
+    },
+    "targetSkills": [
+      "letter.sound.n"
+    ],
+    "audio": "Find something that begins with N."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.n"
+    ],
+    "id": "alpha-c-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet C c",
+    "objective": "Know the name, shape and sound of C and c.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "c"
+    },
+    "targetSkills": [
+      "letter.upper.c",
+      "letter.lower.c"
+    ],
+    "audio": "This is C. Little c."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.c"
+    ],
+    "id": "alpha-c-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "C balloons",
+    "objective": "Find c among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "c",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.c",
+      "letter.upper.c"
+    ],
+    "audio": "Pop every balloon with C."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.c"
+    ],
+    "id": "alpha-c-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write c",
+    "objective": "Form the letter c with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "c"
+    },
+    "targetSkills": [
+      "letter.trace.c"
+    ],
+    "audio": "Trace the letter c."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.c"
+    ],
+    "id": "alpha-c-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "C treasure hunt",
+    "objective": "Find objects whose names begin with c.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "c"
+    },
+    "targetSkills": [
+      "letter.sound.c"
+    ],
+    "audio": "Find something that begins with C."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.c"
+    ],
+    "id": "alpha-k-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet K k",
+    "objective": "Know the name, shape and sound of K and k.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "k"
+    },
+    "targetSkills": [
+      "letter.upper.k",
+      "letter.lower.k"
+    ],
+    "audio": "This is K. Little k."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.k"
+    ],
+    "id": "alpha-k-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "K balloons",
+    "objective": "Find k among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "k",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.k",
+      "letter.upper.k"
+    ],
+    "audio": "Pop every balloon with K."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.k"
+    ],
+    "id": "alpha-k-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write k",
+    "objective": "Form the letter k with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "k"
+    },
+    "targetSkills": [
+      "letter.trace.k"
+    ],
+    "audio": "Trace the letter k."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.k"
+    ],
+    "id": "alpha-k-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "K treasure hunt",
+    "objective": "Find objects whose names begin with k.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "k"
+    },
+    "targetSkills": [
+      "letter.sound.k"
+    ],
+    "audio": "Find something that begins with K."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.k"
+    ],
+    "id": "alpha-e-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet E e",
+    "objective": "Know the name, shape and sound of E and e.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "e"
+    },
+    "targetSkills": [
+      "letter.upper.e",
+      "letter.lower.e"
+    ],
+    "audio": "This is E. Little e."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.e"
+    ],
+    "id": "alpha-e-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "E balloons",
+    "objective": "Find e among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "e",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.e",
+      "letter.upper.e"
+    ],
+    "audio": "Pop every balloon with E."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.e"
+    ],
+    "id": "alpha-e-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write e",
+    "objective": "Form the letter e with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "e"
+    },
+    "targetSkills": [
+      "letter.trace.e"
+    ],
+    "audio": "Trace the letter e."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.e"
+    ],
+    "id": "alpha-e-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "E treasure hunt",
+    "objective": "Find objects whose names begin with e.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "e"
+    },
+    "targetSkills": [
+      "letter.sound.e"
+    ],
+    "audio": "Find something that begins with E."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.e"
+    ],
+    "id": "alpha-d-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet D d",
+    "objective": "Know the name, shape and sound of D and d.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "d"
+    },
+    "targetSkills": [
+      "letter.upper.d",
+      "letter.lower.d"
+    ],
+    "audio": "This is D. Little d."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.d"
+    ],
+    "id": "alpha-d-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "D balloons",
+    "objective": "Find d among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "d",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.d",
+      "letter.upper.d"
+    ],
+    "audio": "Pop every balloon with D."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.d"
+    ],
+    "id": "alpha-d-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write d",
+    "objective": "Form the letter d with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "d"
+    },
+    "targetSkills": [
+      "letter.trace.d"
+    ],
+    "audio": "Trace the letter d."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.d"
+    ],
+    "id": "alpha-d-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "D treasure hunt",
+    "objective": "Find objects whose names begin with d.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "d"
+    },
+    "targetSkills": [
+      "letter.sound.d"
+    ],
+    "audio": "Find something that begins with D."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.d"
+    ],
+    "id": "alpha-g-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet G g",
+    "objective": "Know the name, shape and sound of G and g.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "g"
+    },
+    "targetSkills": [
+      "letter.upper.g",
+      "letter.lower.g"
+    ],
+    "audio": "This is G. Little g."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.g"
+    ],
+    "id": "alpha-g-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "G balloons",
+    "objective": "Find g among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "g",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.g",
+      "letter.upper.g"
+    ],
+    "audio": "Pop every balloon with G."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.g"
+    ],
+    "id": "alpha-g-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write g",
+    "objective": "Form the letter g with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "g"
+    },
+    "targetSkills": [
+      "letter.trace.g"
+    ],
+    "audio": "Trace the letter g."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.g"
+    ],
+    "id": "alpha-g-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "G treasure hunt",
+    "objective": "Find objects whose names begin with g.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "g"
+    },
+    "targetSkills": [
+      "letter.sound.g"
+    ],
+    "audio": "Find something that begins with G."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.g"
+    ],
+    "id": "alpha-o-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet O o",
+    "objective": "Know the name, shape and sound of O and o.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "o"
+    },
+    "targetSkills": [
+      "letter.upper.o",
+      "letter.lower.o"
+    ],
+    "audio": "This is O. Little o."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.o"
+    ],
+    "id": "alpha-o-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "O balloons",
+    "objective": "Find o among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "o",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.o",
+      "letter.upper.o"
+    ],
+    "audio": "Pop every balloon with O."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.o"
+    ],
+    "id": "alpha-o-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write o",
+    "objective": "Form the letter o with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "o"
+    },
+    "targetSkills": [
+      "letter.trace.o"
+    ],
+    "audio": "Trace the letter o."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.o"
+    ],
+    "id": "alpha-o-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "O treasure hunt",
+    "objective": "Find objects whose names begin with o.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "o"
+    },
+    "targetSkills": [
+      "letter.sound.o"
+    ],
+    "audio": "Find something that begins with O."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.o"
+    ],
+    "id": "alpha-h-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet H h",
+    "objective": "Know the name, shape and sound of H and h.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "h"
+    },
+    "targetSkills": [
+      "letter.upper.h",
+      "letter.lower.h"
+    ],
+    "audio": "This is H. Little h."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.h"
+    ],
+    "id": "alpha-h-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "H balloons",
+    "objective": "Find h among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "h",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.h",
+      "letter.upper.h"
+    ],
+    "audio": "Pop every balloon with H."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.h"
+    ],
+    "id": "alpha-h-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write h",
+    "objective": "Form the letter h with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "h"
+    },
+    "targetSkills": [
+      "letter.trace.h"
+    ],
+    "audio": "Trace the letter h."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.h"
+    ],
+    "id": "alpha-h-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "H treasure hunt",
+    "objective": "Find objects whose names begin with h.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "h"
+    },
+    "targetSkills": [
+      "letter.sound.h"
+    ],
+    "audio": "Find something that begins with H."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.h"
+    ],
+    "id": "alpha-r-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet R r",
+    "objective": "Know the name, shape and sound of R and r.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "r"
+    },
+    "targetSkills": [
+      "letter.upper.r",
+      "letter.lower.r"
+    ],
+    "audio": "This is R. Little r."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.r"
+    ],
+    "id": "alpha-r-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "R balloons",
+    "objective": "Find r among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "r",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.r",
+      "letter.upper.r"
+    ],
+    "audio": "Pop every balloon with R."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.r"
+    ],
+    "id": "alpha-r-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write r",
+    "objective": "Form the letter r with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "r"
+    },
+    "targetSkills": [
+      "letter.trace.r"
+    ],
+    "audio": "Trace the letter r."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.r"
+    ],
+    "id": "alpha-r-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "R treasure hunt",
+    "objective": "Find objects whose names begin with r.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "r"
+    },
+    "targetSkills": [
+      "letter.sound.r"
+    ],
+    "audio": "Find something that begins with R."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.r"
+    ],
+    "id": "alpha-b-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet B b",
+    "objective": "Know the name, shape and sound of B and b.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "b"
+    },
+    "targetSkills": [
+      "letter.upper.b",
+      "letter.lower.b"
+    ],
+    "audio": "This is B. Little b."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.b"
+    ],
+    "id": "alpha-b-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "B balloons",
+    "objective": "Find b among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "b",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.b",
+      "letter.upper.b"
+    ],
+    "audio": "Pop every balloon with B."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.b"
+    ],
+    "id": "alpha-b-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write b",
+    "objective": "Form the letter b with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "b"
+    },
+    "targetSkills": [
+      "letter.trace.b"
+    ],
+    "audio": "Trace the letter b."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.b"
+    ],
+    "id": "alpha-b-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "B treasure hunt",
+    "objective": "Find objects whose names begin with b.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "b"
+    },
+    "targetSkills": [
+      "letter.sound.b"
+    ],
+    "audio": "Find something that begins with B."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.b"
+    ],
+    "id": "alpha-f-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet F f",
+    "objective": "Know the name, shape and sound of F and f.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "f"
+    },
+    "targetSkills": [
+      "letter.upper.f",
+      "letter.lower.f"
+    ],
+    "audio": "This is F. Little f."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.f"
+    ],
+    "id": "alpha-f-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "F balloons",
+    "objective": "Find f among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "f",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.f",
+      "letter.upper.f"
+    ],
+    "audio": "Pop every balloon with F."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.f"
+    ],
+    "id": "alpha-f-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write f",
+    "objective": "Form the letter f with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "f"
+    },
+    "targetSkills": [
+      "letter.trace.f"
+    ],
+    "audio": "Trace the letter f."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.f"
+    ],
+    "id": "alpha-f-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "F treasure hunt",
+    "objective": "Find objects whose names begin with f.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "f"
+    },
+    "targetSkills": [
+      "letter.sound.f"
+    ],
+    "audio": "Find something that begins with F."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.f"
+    ],
+    "id": "alpha-l-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet L l",
+    "objective": "Know the name, shape and sound of L and l.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "l"
+    },
+    "targetSkills": [
+      "letter.upper.l",
+      "letter.lower.l"
+    ],
+    "audio": "This is L. Little l."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.l"
+    ],
+    "id": "alpha-l-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "L balloons",
+    "objective": "Find l among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "l",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.l",
+      "letter.upper.l"
+    ],
+    "audio": "Pop every balloon with L."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.l"
+    ],
+    "id": "alpha-l-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write l",
+    "objective": "Form the letter l with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "l"
+    },
+    "targetSkills": [
+      "letter.trace.l"
+    ],
+    "audio": "Trace the letter l."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.l"
+    ],
+    "id": "alpha-l-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "L treasure hunt",
+    "objective": "Find objects whose names begin with l.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "l"
+    },
+    "targetSkills": [
+      "letter.sound.l"
+    ],
+    "audio": "Find something that begins with L."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.l"
+    ],
+    "id": "alpha-u-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet U u",
+    "objective": "Know the name, shape and sound of U and u.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "u"
+    },
+    "targetSkills": [
+      "letter.upper.u",
+      "letter.lower.u"
+    ],
+    "audio": "This is U. Little u."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.u"
+    ],
+    "id": "alpha-u-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "U balloons",
+    "objective": "Find u among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "u",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.u",
+      "letter.upper.u"
+    ],
+    "audio": "Pop every balloon with U."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.u"
+    ],
+    "id": "alpha-u-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write u",
+    "objective": "Form the letter u with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "u"
+    },
+    "targetSkills": [
+      "letter.trace.u"
+    ],
+    "audio": "Trace the letter u."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.u"
+    ],
+    "id": "alpha-u-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "U treasure hunt",
+    "objective": "Find objects whose names begin with u.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "u"
+    },
+    "targetSkills": [
+      "letter.sound.u"
+    ],
+    "audio": "Find something that begins with U."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.u"
+    ],
+    "id": "alpha-j-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet J j",
+    "objective": "Know the name, shape and sound of J and j.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "j"
+    },
+    "targetSkills": [
+      "letter.upper.j",
+      "letter.lower.j"
+    ],
+    "audio": "This is J. Little j."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.j"
+    ],
+    "id": "alpha-j-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "J balloons",
+    "objective": "Find j among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "j",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.j",
+      "letter.upper.j"
+    ],
+    "audio": "Pop every balloon with J."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.j"
+    ],
+    "id": "alpha-j-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write j",
+    "objective": "Form the letter j with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "j"
+    },
+    "targetSkills": [
+      "letter.trace.j"
+    ],
+    "audio": "Trace the letter j."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.j"
+    ],
+    "id": "alpha-j-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "J treasure hunt",
+    "objective": "Find objects whose names begin with j.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "j"
+    },
+    "targetSkills": [
+      "letter.sound.j"
+    ],
+    "audio": "Find something that begins with J."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.j"
+    ],
+    "id": "alpha-w-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet W w",
+    "objective": "Know the name, shape and sound of W and w.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "w"
+    },
+    "targetSkills": [
+      "letter.upper.w",
+      "letter.lower.w"
+    ],
+    "audio": "This is W. Little w."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.w"
+    ],
+    "id": "alpha-w-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "W balloons",
+    "objective": "Find w among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "w",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.w",
+      "letter.upper.w"
+    ],
+    "audio": "Pop every balloon with W."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.w"
+    ],
+    "id": "alpha-w-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write w",
+    "objective": "Form the letter w with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "w"
+    },
+    "targetSkills": [
+      "letter.trace.w"
+    ],
+    "audio": "Trace the letter w."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.w"
+    ],
+    "id": "alpha-w-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "W treasure hunt",
+    "objective": "Find objects whose names begin with w.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "w"
+    },
+    "targetSkills": [
+      "letter.sound.w"
+    ],
+    "audio": "Find something that begins with W."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.w"
+    ],
+    "id": "alpha-v-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet V v",
+    "objective": "Know the name, shape and sound of V and v.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "v"
+    },
+    "targetSkills": [
+      "letter.upper.v",
+      "letter.lower.v"
+    ],
+    "audio": "This is V. Little v."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.v"
+    ],
+    "id": "alpha-v-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "V balloons",
+    "objective": "Find v among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "v",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.v",
+      "letter.upper.v"
+    ],
+    "audio": "Pop every balloon with V."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.v"
+    ],
+    "id": "alpha-v-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write v",
+    "objective": "Form the letter v with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "v"
+    },
+    "targetSkills": [
+      "letter.trace.v"
+    ],
+    "audio": "Trace the letter v."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.v"
+    ],
+    "id": "alpha-v-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "V treasure hunt",
+    "objective": "Find objects whose names begin with v.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "v"
+    },
+    "targetSkills": [
+      "letter.sound.v"
+    ],
+    "audio": "Find something that begins with V."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.v"
+    ],
+    "id": "alpha-x-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet X x",
+    "objective": "Know the name, shape and sound of X and x.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "x"
+    },
+    "targetSkills": [
+      "letter.upper.x",
+      "letter.lower.x"
+    ],
+    "audio": "This is X. Little x."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.x"
+    ],
+    "id": "alpha-x-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "X balloons",
+    "objective": "Find x among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "x",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.x",
+      "letter.upper.x"
+    ],
+    "audio": "Pop every balloon with X."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.x"
+    ],
+    "id": "alpha-x-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write x",
+    "objective": "Form the letter x with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "x"
+    },
+    "targetSkills": [
+      "letter.trace.x"
+    ],
+    "audio": "Trace the letter x."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.x"
+    ],
+    "id": "alpha-x-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "X treasure hunt",
+    "objective": "Find objects whose names begin with x.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "x"
+    },
+    "targetSkills": [
+      "letter.sound.x"
+    ],
+    "audio": "Find something that begins with X."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.x"
+    ],
+    "id": "alpha-y-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet Y y",
+    "objective": "Know the name, shape and sound of Y and y.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "y"
+    },
+    "targetSkills": [
+      "letter.upper.y",
+      "letter.lower.y"
+    ],
+    "audio": "This is Y. Little y."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.y"
+    ],
+    "id": "alpha-y-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Y balloons",
+    "objective": "Find y among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "y",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.y",
+      "letter.upper.y"
+    ],
+    "audio": "Pop every balloon with Y."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.y"
+    ],
+    "id": "alpha-y-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write y",
+    "objective": "Form the letter y with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "y"
+    },
+    "targetSkills": [
+      "letter.trace.y"
+    ],
+    "audio": "Trace the letter y."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.y"
+    ],
+    "id": "alpha-y-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Y treasure hunt",
+    "objective": "Find objects whose names begin with y.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "y"
+    },
+    "targetSkills": [
+      "letter.sound.y"
+    ],
+    "audio": "Find something that begins with Y."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.y"
+    ],
+    "id": "alpha-z-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet Z z",
+    "objective": "Know the name, shape and sound of Z and z.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "z"
+    },
+    "targetSkills": [
+      "letter.upper.z",
+      "letter.lower.z"
+    ],
+    "audio": "This is Z. Little z."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.z"
+    ],
+    "id": "alpha-z-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Z balloons",
+    "objective": "Find z among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "z",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.z",
+      "letter.upper.z"
+    ],
+    "audio": "Pop every balloon with Z."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.z"
+    ],
+    "id": "alpha-z-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write z",
+    "objective": "Form the letter z with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "z"
+    },
+    "targetSkills": [
+      "letter.trace.z"
+    ],
+    "audio": "Trace the letter z."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.z"
+    ],
+    "id": "alpha-z-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Z treasure hunt",
+    "objective": "Find objects whose names begin with z.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "z"
+    },
+    "targetSkills": [
+      "letter.sound.z"
+    ],
+    "audio": "Find something that begins with Z."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.z"
+    ],
+    "id": "alpha-q-meet",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Meet Q q",
+    "objective": "Know the name, shape and sound of Q and q.",
+    "gameType": "letter-intro",
+    "params": {
+      "letter": "q"
+    },
+    "targetSkills": [
+      "letter.upper.q",
+      "letter.lower.q"
+    ],
+    "audio": "This is Q. Little q."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.q"
+    ],
+    "id": "alpha-q-balloons",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Q balloons",
+    "objective": "Find q among other letters in random places.",
+    "gameType": "balloon-pop",
+    "params": {
+      "letter": "q",
+      "mixCase": true
+    },
+    "targetSkills": [
+      "letter.lower.q",
+      "letter.upper.q"
+    ],
+    "audio": "Pop every balloon with Q."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.q"
+    ],
+    "id": "alpha-q-trace",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Write q",
+    "objective": "Form the letter q with the right strokes.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "q"
+    },
+    "targetSkills": [
+      "letter.trace.q"
+    ],
+    "audio": "Trace the letter q."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.q"
+    ],
+    "id": "alpha-q-hunt",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Q treasure hunt",
+    "objective": "Find objects whose names begin with q.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "letter": "q"
+    },
+    "targetSkills": [
+      "letter.sound.q"
+    ],
+    "audio": "Find something that begins with Q."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.a",
+      "letter.upper.m",
+      "letter.upper.s"
+    ],
+    "id": "alpha-case-match",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Big and small",
+    "objective": "Match uppercase letters to lowercase letters.",
+    "gameType": "case-match",
+    "params": {},
+    "targetSkills": [
+      "alphabet.case-match"
+    ],
+    "audio": "Match each big letter with its small letter."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 8,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.upper.a",
+      "letter.upper.t"
+    ],
+    "id": "alpha-random",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "Letter detective",
+    "objective": "Identify letters in random order, in different fonts.",
+    "gameType": "letter-find",
+    "params": {},
+    "targetSkills": [],
+    "audio": "Touch the letter."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 8,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.b",
+      "letter.lower.d"
+    ],
+    "id": "alpha-confuse-b-d",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "b or d?",
+    "objective": "Tell b and d apart by shape and sound.",
+    "gameType": "letter-find",
+    "params": {
+      "pool": [
+        "b",
+        "d"
+      ],
+      "fonts": true
+    },
+    "targetSkills": [
+      "letter.confusion.b-d"
+    ],
+    "audio": "Touch the letter."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 8,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.p",
+      "letter.lower.q"
+    ],
+    "id": "alpha-confuse-p-q",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "p or q?",
+    "objective": "Tell p and q apart by shape and sound.",
+    "gameType": "letter-find",
+    "params": {
+      "pool": [
+        "p",
+        "q"
+      ],
+      "fonts": true
+    },
+    "targetSkills": [
+      "letter.confusion.p-q"
+    ],
+    "audio": "Touch the letter."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 8,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.m",
+      "letter.lower.n"
+    ],
+    "id": "alpha-confuse-m-n",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "m or n?",
+    "objective": "Tell m and n apart by shape and sound.",
+    "gameType": "letter-find",
+    "params": {
+      "pool": [
+        "m",
+        "n"
+      ],
+      "fonts": true
+    },
+    "targetSkills": [
+      "letter.confusion.m-n"
+    ],
+    "audio": "Touch the letter."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 8,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.i",
+      "letter.lower.l"
+    ],
+    "id": "alpha-confuse-i-l",
+    "world": "alphabet",
+    "subject": "literacy",
+    "title": "i or l?",
+    "objective": "Tell i and l apart by shape and sound.",
+    "gameType": "letter-find",
+    "params": {
+      "pool": [
+        "i",
+        "l"
+      ],
+      "fonts": true
+    },
+    "targetSkills": [
+      "letter.confusion.i-l"
+    ],
+    "audio": "Touch the letter."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 3,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.lower.a"
+    ],
+    "id": "vowel-identify",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Vowel friends",
+    "objective": "Spot the vowels a, e, i, o and u among consonants.",
+    "gameType": "balloon-pop",
+    "params": {
+      "vowels": true
+    },
+    "targetSkills": [
+      "vowel.identify"
+    ],
+    "audio": "Pop the vowel balloons."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.sound.a"
+    ],
+    "id": "vowel-short-a",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Short a",
+    "objective": "Hear the short a sound in words.",
+    "gameType": "sound-detective",
+    "params": {
+      "sound": "a",
+      "position": "middle"
+    },
+    "targetSkills": [
+      "vowel.short.a"
+    ],
+    "audio": "Find words with the a sound."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.sound.e"
+    ],
+    "id": "vowel-short-e",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Short e",
+    "objective": "Hear the short e sound in words.",
+    "gameType": "sound-detective",
+    "params": {
+      "sound": "e",
+      "position": "middle"
+    },
+    "targetSkills": [
+      "vowel.short.e"
+    ],
+    "audio": "Find words with the e sound."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.sound.i"
+    ],
+    "id": "vowel-short-i",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Short i",
+    "objective": "Hear the short i sound in words.",
+    "gameType": "sound-detective",
+    "params": {
+      "sound": "i",
+      "position": "middle"
+    },
+    "targetSkills": [
+      "vowel.short.i"
+    ],
+    "audio": "Find words with the i sound."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.sound.o"
+    ],
+    "id": "vowel-short-o",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Short o",
+    "objective": "Hear the short o sound in words.",
+    "gameType": "sound-detective",
+    "params": {
+      "sound": "o",
+      "position": "middle"
+    },
+    "targetSkills": [
+      "vowel.short.o"
+    ],
+    "audio": "Find words with the o sound."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.sound.u"
+    ],
+    "id": "vowel-short-u",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Short u",
+    "objective": "Hear the short u sound in words.",
+    "gameType": "sound-detective",
+    "params": {
+      "sound": "u",
+      "position": "middle"
+    },
+    "targetSkills": [
+      "vowel.short.u"
+    ],
+    "audio": "Find words with the u sound."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "vowel.short.a",
+      "vowel.short.i"
+    ],
+    "id": "vowel-rescue",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Vowel rescue",
+    "objective": "Put the missing vowel back into a word.",
+    "gameType": "vowel-rescue",
+    "params": {},
+    "targetSkills": [
+      "vowel.missing"
+    ],
+    "audio": "Which vowel is missing?"
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "vowel.short.a",
+      "vowel.short.i",
+      "vowel.short.o"
+    ],
+    "id": "vowel-long",
+    "world": "vowels",
+    "subject": "literacy",
+    "title": "Long vowels",
+    "objective": "Hear long vowel sounds like ai, ee, igh and oa.",
+    "gameType": "sound-detective",
+    "params": {
+      "soundSet": [
+        "ai",
+        "ee",
+        "igh",
+        "oa"
+      ],
+      "position": "any"
+    },
+    "targetSkills": [
+      "vowel.long"
+    ],
+    "audio": "Find the long sound."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "letter.sound.s",
+      "letter.sound.m"
+    ],
+    "id": "phon-begin",
+    "world": "phonics",
+    "subject": "literacy",
+    "title": "First sounds",
+    "objective": "Find objects by their beginning sound.",
+    "gameType": "sound-detective",
+    "params": {
+      "position": "begin"
+    },
+    "targetSkills": [
+      "phonics.begin"
+    ],
+    "audio": "Tap everything that begins with this sound."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.begin"
+    ],
+    "id": "phon-end",
+    "world": "phonics",
+    "subject": "literacy",
+    "title": "Last sounds",
+    "objective": "Find objects by their ending sound.",
+    "gameType": "sound-detective",
+    "params": {
+      "position": "end"
+    },
+    "targetSkills": [
+      "phonics.end"
+    ],
+    "audio": "Tap everything that ends with this sound."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.begin",
+      "vowel.short.a"
+    ],
+    "id": "phon-blend",
+    "world": "phonics",
+    "subject": "literacy",
+    "title": "Sound blocks",
+    "objective": "Blend individual sounds to make a word.",
+    "gameType": "word-blocks",
+    "params": {
+      "pattern": "cvc"
+    },
+    "targetSkills": [
+      "phonics.blend.cvc"
+    ],
+    "audio": "Listen to the sounds. What is the word?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.blend.cvc"
+    ],
+    "id": "phon-segment",
+    "world": "phonics",
+    "subject": "literacy",
+    "title": "Sound splitter",
+    "objective": "Break a word into its sounds.",
+    "gameType": "spelling-puzzle",
+    "params": {
+      "pattern": "cvc",
+      "mode": "sounds"
+    },
+    "targetSkills": [
+      "phonics.segment"
+    ],
+    "audio": "Build the word sound by sound."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.blend.cvc"
+    ],
+    "id": "phon-digraph",
+    "world": "phonics",
+    "subject": "literacy",
+    "title": "Two letters, one sound",
+    "objective": "Hear and read sh, ch, th and wh.",
+    "gameType": "sound-detective",
+    "params": {
+      "soundSet": [
+        "sh",
+        "ch",
+        "th",
+        "wh"
+      ],
+      "position": "any"
+    },
+    "targetSkills": [
+      "phonics.digraph"
+    ],
+    "audio": "Find the sound."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 5,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [],
+    "id": "phon-say",
+    "world": "phonics",
+    "subject": "literacy",
+    "title": "Say it!",
+    "objective": "Practise saying object names out loud.",
+    "gameType": "pronunciation",
+    "params": {},
+    "targetSkills": [
+      "word.vocab"
+    ],
+    "audio": "Say the name of the picture."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.begin"
+    ],
+    "id": "syl-clap",
+    "world": "syllables",
+    "subject": "literacy",
+    "title": "Clap the beats",
+    "objective": "Clap and count the syllables in a word.",
+    "gameType": "syllable-clap",
+    "params": {
+      "max": 4
+    },
+    "targetSkills": [
+      "syllable.count"
+    ],
+    "audio": "Listen and clap the beats."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 4,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "syllable.count"
+    ],
+    "id": "syl-hunt",
+    "world": "syllables",
+    "subject": "literacy",
+    "title": "Beat hunt",
+    "objective": "Find objects with a given number of syllables.",
+    "gameType": "treasure-hunt",
+    "params": {
+      "syllables": true
+    },
+    "targetSkills": [
+      "syllable.count"
+    ],
+    "audio": "Find the object with this many beats."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "syllable.count"
+    ],
+    "id": "syl-train",
+    "world": "syllables",
+    "subject": "literacy",
+    "title": "Syllable train",
+    "objective": "Put syllables in order to make a word.",
+    "gameType": "syllable-train",
+    "params": {},
+    "targetSkills": [
+      "syllable.build"
+    ],
+    "audio": "Put the train cars in order."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [],
+    "id": "word-tap",
+    "world": "words",
+    "subject": "literacy",
+    "title": "Explore the village",
+    "objective": "Tap objects to hear and see their names.",
+    "gameType": "object-hunt",
+    "params": {
+      "scene": "village"
+    },
+    "targetSkills": [
+      "word.vocab"
+    ],
+    "audio": "Touch the object."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.blend.cvc"
+    ],
+    "id": "word-cvc-read",
+    "world": "words",
+    "subject": "literacy",
+    "title": "Read and find",
+    "objective": "Read a three-letter word and find its picture.",
+    "gameType": "word-read",
+    "params": {
+      "pattern": "cvc"
+    },
+    "targetSkills": [
+      "word.cvc"
+    ],
+    "audio": "Read the word. Find the picture."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 1,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc"
+    ],
+    "id": "word-memory",
+    "world": "words",
+    "subject": "literacy",
+    "title": "Memory cards",
+    "objective": "Match pictures with their words.",
+    "gameType": "memory-cards",
+    "params": {},
+    "targetSkills": [
+      "word.cvc"
+    ],
+    "audio": "Find the pairs."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc"
+    ],
+    "id": "word-sight",
+    "world": "words",
+    "subject": "literacy",
+    "title": "Sight word stars",
+    "objective": "Recognise common sight words.",
+    "gameType": "sight-words",
+    "params": {},
+    "targetSkills": [
+      "word.sight"
+    ],
+    "audio": "Touch the word."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc",
+      "phonics.digraph"
+    ],
+    "id": "word-longer",
+    "world": "words",
+    "subject": "literacy",
+    "title": "Bigger words",
+    "objective": "Read four and five letter words.",
+    "gameType": "word-read",
+    "params": {
+      "minLen": 4
+    },
+    "targetSkills": [
+      "word.longer"
+    ],
+    "audio": "Read the word. Find the picture."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.begin"
+    ],
+    "id": "spell-missing",
+    "world": "spelling",
+    "subject": "literacy",
+    "title": "Missing letter",
+    "objective": "Fill in the missing first or last letter.",
+    "gameType": "missing-letter",
+    "params": {},
+    "targetSkills": [
+      "spell.missing"
+    ],
+    "audio": "Which letter is missing?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "phonics.segment"
+    ],
+    "id": "spell-cvc",
+    "world": "spelling",
+    "subject": "literacy",
+    "title": "Spelling puzzle",
+    "objective": "Spell three-letter words by dragging letters.",
+    "gameType": "spelling-puzzle",
+    "params": {
+      "pattern": "cvc"
+    },
+    "targetSkills": [
+      "spell.cvc"
+    ],
+    "audio": "Spell the word."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "sound",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "spell.cvc"
+    ],
+    "id": "spell-longer",
+    "world": "spelling",
+    "subject": "literacy",
+    "title": "Castle words",
+    "objective": "Spell longer words with fewer hints.",
+    "gameType": "spelling-puzzle",
+    "params": {
+      "minLen": 4
+    },
+    "targetSkills": [
+      "spell.longer"
+    ],
+    "audio": "Spell the word."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "spell.cvc"
+    ],
+    "id": "spell-fix",
+    "world": "spelling",
+    "subject": "literacy",
+    "title": "Fix it!",
+    "objective": "Find the correctly spelled word.",
+    "gameType": "spell-fix",
+    "params": {},
+    "targetSkills": [
+      "spell.correct"
+    ],
+    "audio": "Which one is spelled right?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 1,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc"
+    ],
+    "id": "read-aminata-market",
+    "world": "reading",
+    "subject": "literacy",
+    "title": "Story time",
+    "objective": "Read along, then answer questions about the story.",
+    "gameType": "story",
+    "params": {
+      "story": "aminata-market"
+    },
+    "targetSkills": [
+      "read.sentence",
+      "read.comprehension"
+    ],
+    "audio": "Let us read a story."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 1,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc"
+    ],
+    "id": "read-sorie-kite",
+    "world": "reading",
+    "subject": "literacy",
+    "title": "Story time",
+    "objective": "Read along, then answer questions about the story.",
+    "gameType": "story",
+    "params": {
+      "story": "sorie-kite"
+    },
+    "targetSkills": [
+      "read.sentence",
+      "read.comprehension"
+    ],
+    "audio": "Let us read a story."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 1,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc"
+    ],
+    "id": "read-rain-village",
+    "world": "reading",
+    "subject": "literacy",
+    "title": "Story time",
+    "objective": "Read along, then answer questions about the story.",
+    "gameType": "story",
+    "params": {
+      "story": "rain-village"
+    },
+    "targetSkills": [
+      "read.sentence",
+      "read.comprehension"
+    ],
+    "audio": "Let us read a story."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 1,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc"
+    ],
+    "id": "read-kadie-shells",
+    "world": "reading",
+    "subject": "literacy",
+    "title": "Story time",
+    "objective": "Read along, then answer questions about the story.",
+    "gameType": "story",
+    "params": {
+      "story": "kadie-shells"
+    },
+    "targetSkills": [
+      "read.sentence",
+      "read.comprehension"
+    ],
+    "audio": "Let us read a story."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 1,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "word.cvc"
+    ],
+    "id": "read-musa-school",
+    "world": "reading",
+    "subject": "literacy",
+    "title": "Story time",
+    "objective": "Read along, then answer questions about the story.",
+    "gameType": "story",
+    "params": {
+      "story": "musa-school"
+    },
+    "targetSkills": [
+      "read.sentence",
+      "read.comprehension"
+    ],
+    "audio": "Let us read a story."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "read.sentence"
+    ],
+    "id": "read-build",
+    "world": "reading",
+    "subject": "literacy",
+    "title": "Sentence builder",
+    "objective": "Put words in order to make a sentence.",
+    "gameType": "sentence-builder",
+    "params": {},
+    "targetSkills": [
+      "read.build"
+    ],
+    "audio": "Build the sentence."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "read.comprehension"
+    ],
+    "id": "read-sequence",
+    "world": "reading",
+    "subject": "literacy",
+    "title": "What happened first?",
+    "objective": "Put story pictures in order.",
+    "gameType": "story-sequence",
+    "params": {},
+    "targetSkills": [
+      "read.sequence"
+    ],
+    "audio": "Put the story in order."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.1"
+    ],
+    "id": "num-0-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 0",
+    "objective": "Recognise 0, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 0
+    },
+    "targetSkills": [
+      "number.recog.0"
+    ],
+    "audio": "This is 0."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [],
+    "id": "num-1-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 1",
+    "objective": "Recognise 1, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 1
+    },
+    "targetSkills": [
+      "number.recog.1"
+    ],
+    "audio": "This is 1."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.1"
+    ],
+    "id": "num-2-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 2",
+    "objective": "Recognise 2, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 2
+    },
+    "targetSkills": [
+      "number.recog.2"
+    ],
+    "audio": "This is 2."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.2"
+    ],
+    "id": "num-3-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 3",
+    "objective": "Recognise 3, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 3
+    },
+    "targetSkills": [
+      "number.recog.3"
+    ],
+    "audio": "This is 3."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.3"
+    ],
+    "id": "num-4-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 4",
+    "objective": "Recognise 4, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 4
+    },
+    "targetSkills": [
+      "number.recog.4"
+    ],
+    "audio": "This is 4."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.4"
+    ],
+    "id": "num-5-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 5",
+    "objective": "Recognise 5, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 5
+    },
+    "targetSkills": [
+      "number.recog.5"
+    ],
+    "audio": "This is 5."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.5"
+    ],
+    "id": "num-6-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 6",
+    "objective": "Recognise 6, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 6
+    },
+    "targetSkills": [
+      "number.recog.6"
+    ],
+    "audio": "This is 6."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.6"
+    ],
+    "id": "num-7-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 7",
+    "objective": "Recognise 7, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 7
+    },
+    "targetSkills": [
+      "number.recog.7"
+    ],
+    "audio": "This is 7."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.7"
+    ],
+    "id": "num-8-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 8",
+    "objective": "Recognise 8, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 8
+    },
+    "targetSkills": [
+      "number.recog.8"
+    ],
+    "audio": "This is 8."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.8"
+    ],
+    "id": "num-9-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 9",
+    "objective": "Recognise 9, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 9
+    },
+    "targetSkills": [
+      "number.recog.9"
+    ],
+    "audio": "This is 9."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.9"
+    ],
+    "id": "num-10-meet",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number 10",
+    "objective": "Recognise 10, its name and its quantity.",
+    "gameType": "number-intro",
+    "params": {
+      "n": 10
+    },
+    "targetSkills": [
+      "number.recog.10"
+    ],
+    "audio": "This is 10."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 4,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.3"
+    ],
+    "id": "num-fishing",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number fishing",
+    "objective": "Recognise numbers in random order.",
+    "gameType": "number-fishing",
+    "params": {
+      "max": 10
+    },
+    "targetSkills": [],
+    "audio": "Catch the fish with the number."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 4,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.12"
+    ],
+    "id": "num-fishing-20",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Deep sea numbers",
+    "objective": "Recognise numbers to 20, including 12 and 21.",
+    "gameType": "number-fishing",
+    "params": {
+      "max": 21,
+      "focus": [
+        12,
+        21,
+        13,
+        31
+      ]
+    },
+    "targetSkills": [
+      "number.confusion.12-21"
+    ],
+    "audio": "Catch the fish with the number."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 8,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.6",
+      "number.recog.9"
+    ],
+    "id": "num-6-9",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "6 or 9?",
+    "objective": "Tell 6 and 9 apart.",
+    "gameType": "number-find",
+    "params": {
+      "pool": [
+        6,
+        9
+      ]
+    },
+    "targetSkills": [
+      "number.confusion.6-9"
+    ],
+    "audio": "Touch the number."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.0"
+    ],
+    "id": "num-0-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 0",
+    "objective": "Form the number 0.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "0"
+    },
+    "targetSkills": [
+      "number.trace.0"
+    ],
+    "audio": "Trace the number 0."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.1"
+    ],
+    "id": "num-1-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 1",
+    "objective": "Form the number 1.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "1"
+    },
+    "targetSkills": [
+      "number.trace.1"
+    ],
+    "audio": "Trace the number 1."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.2"
+    ],
+    "id": "num-2-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 2",
+    "objective": "Form the number 2.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "2"
+    },
+    "targetSkills": [
+      "number.trace.2"
+    ],
+    "audio": "Trace the number 2."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.3"
+    ],
+    "id": "num-3-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 3",
+    "objective": "Form the number 3.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "3"
+    },
+    "targetSkills": [
+      "number.trace.3"
+    ],
+    "audio": "Trace the number 3."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.4"
+    ],
+    "id": "num-4-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 4",
+    "objective": "Form the number 4.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "4"
+    },
+    "targetSkills": [
+      "number.trace.4"
+    ],
+    "audio": "Trace the number 4."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.5"
+    ],
+    "id": "num-5-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 5",
+    "objective": "Form the number 5.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "5"
+    },
+    "targetSkills": [
+      "number.trace.5"
+    ],
+    "audio": "Trace the number 5."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.6"
+    ],
+    "id": "num-6-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 6",
+    "objective": "Form the number 6.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "6"
+    },
+    "targetSkills": [
+      "number.trace.6"
+    ],
+    "audio": "Trace the number 6."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.7"
+    ],
+    "id": "num-7-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 7",
+    "objective": "Form the number 7.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "7"
+    },
+    "targetSkills": [
+      "number.trace.7"
+    ],
+    "audio": "Trace the number 7."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.8"
+    ],
+    "id": "num-8-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 8",
+    "objective": "Form the number 8.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "8"
+    },
+    "targetSkills": [
+      "number.trace.8"
+    ],
+    "audio": "Trace the number 8."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 2,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.9"
+    ],
+    "id": "num-9-trace",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Write 9",
+    "objective": "Form the number 9.",
+    "gameType": "tracing",
+    "params": {
+      "glyph": "9"
+    },
+    "targetSkills": [
+      "number.trace.9"
+    ],
+    "audio": "Trace the number 9."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [],
+    "id": "count-fruit-5",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Fruit counting",
+    "objective": "Count up to 5 objects accurately.",
+    "gameType": "fruit-counting",
+    "params": {
+      "max": 5,
+      "scene": "market"
+    },
+    "targetSkills": [
+      "count.5"
+    ],
+    "audio": "How many can you count?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.5"
+    ],
+    "id": "count-fruit-10",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Market counting",
+    "objective": "Count up to 10 objects.",
+    "gameType": "fruit-counting",
+    "params": {
+      "max": 10,
+      "scene": "market"
+    },
+    "targetSkills": [
+      "count.10"
+    ],
+    "audio": "How many can you count?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.10"
+    ],
+    "id": "count-on-20",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Count to 20",
+    "objective": "Say and continue the counting sequence to 20.",
+    "gameType": "number-train",
+    "params": {
+      "max": 20
+    },
+    "targetSkills": [
+      "count.20"
+    ],
+    "audio": "Which number comes next?"
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [],
+    "id": "count-find",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Find them all",
+    "objective": "Find a given number of objects in a scene.",
+    "gameType": "object-count-hunt",
+    "params": {
+      "max": 5
+    },
+    "targetSkills": [
+      "count.5"
+    ],
+    "audio": "Find the objects."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.5"
+    ],
+    "id": "num-train",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Number train",
+    "objective": "Find the missing number in a sequence.",
+    "gameType": "number-train",
+    "params": {
+      "max": 20
+    },
+    "targetSkills": [
+      "number.sequence"
+    ],
+    "audio": "Which number is missing from the train?"
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.sequence"
+    ],
+    "id": "num-skip",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Skip counting train",
+    "objective": "Count in twos, fives and tens.",
+    "gameType": "number-train",
+    "params": {
+      "steps": [
+        2,
+        5,
+        10
+      ]
+    },
+    "targetSkills": [
+      "number.skip"
+    ],
+    "audio": "Which number comes next?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.10"
+    ],
+    "id": "num-compare",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "More or less",
+    "objective": "Compare two groups and two numbers.",
+    "gameType": "compare",
+    "params": {},
+    "targetSkills": [
+      "number.compare"
+    ],
+    "audio": "Which has more?"
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.20"
+    ],
+    "id": "num-odd-even",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Odd or even",
+    "objective": "Pair objects to see odd and even numbers.",
+    "gameType": "odd-even",
+    "params": {},
+    "targetSkills": [
+      "number.odd-even"
+    ],
+    "audio": "Is this number odd or even?"
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.20"
+    ],
+    "id": "num-place",
+    "world": "numbers",
+    "subject": "maths",
+    "title": "Tens and ones",
+    "objective": "Read numbers made of tens and ones.",
+    "gameType": "place-value",
+    "params": {},
+    "targetSkills": [
+      "number.place-value"
+    ],
+    "audio": "How many tens and ones?"
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.5"
+    ],
+    "id": "math-add-basket",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Addition basket",
+    "objective": "Add by putting more objects into a basket and counting.",
+    "gameType": "addition-basket",
+    "params": {
+      "max": 5
+    },
+    "targetSkills": [
+      "math.add.5"
+    ],
+    "audio": "Put more in the basket."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "math.add.5"
+    ],
+    "id": "math-add-10",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Bigger basket",
+    "objective": "Add within 10 with objects, then with numbers.",
+    "gameType": "addition-basket",
+    "params": {
+      "max": 10,
+      "equation": true
+    },
+    "targetSkills": [
+      "math.add.10"
+    ],
+    "audio": "Put more in the basket."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.5"
+    ],
+    "id": "math-sub",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Take away",
+    "objective": "Subtract by taking objects out of a basket.",
+    "gameType": "subtraction",
+    "params": {
+      "max": 5
+    },
+    "targetSkills": [
+      "math.sub.5"
+    ],
+    "audio": "Take some out of the basket."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "math.sub.5"
+    ],
+    "id": "math-sub-10",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Take away more",
+    "objective": "Subtract within 10.",
+    "gameType": "subtraction",
+    "params": {
+      "max": 10,
+      "equation": true
+    },
+    "targetSkills": [
+      "math.sub.10"
+    ],
+    "audio": "Take some out of the basket."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "math.add.10"
+    ],
+    "id": "math-bonds",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Make ten",
+    "objective": "Find number pairs that make 10.",
+    "gameType": "number-bonds",
+    "params": {
+      "total": 10
+    },
+    "targetSkills": [
+      "math.bonds.10"
+    ],
+    "audio": "How many more make ten?"
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "math.add.10"
+    ],
+    "id": "math-mult",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Multiplication garden",
+    "objective": "Understand multiplication as equal groups.",
+    "gameType": "multiplication-garden",
+    "params": {},
+    "targetSkills": [
+      "math.mult"
+    ],
+    "audio": "How many flowers in the garden?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.10"
+    ],
+    "id": "math-share",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Fair sharing",
+    "objective": "Share objects equally between two children.",
+    "gameType": "sharing",
+    "params": {},
+    "targetSkills": [
+      "math.share"
+    ],
+    "audio": "Share them fairly."
+  },
+  {
+    "difficulty": 1,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [],
+    "id": "math-shapes",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Shape discovery",
+    "objective": "Name circles, squares and triangles.",
+    "gameType": "shape-discovery",
+    "params": {},
+    "targetSkills": [
+      "math.shapes"
+    ],
+    "audio": "Find the shape."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "math.shapes"
+    ],
+    "id": "math-patterns",
+    "world": "maths",
+    "subject": "maths",
+    "title": "What comes next?",
+    "objective": "Continue a repeating pattern.",
+    "gameType": "pattern",
+    "params": {},
+    "targetSkills": [
+      "math.patterns"
+    ],
+    "audio": "What comes next?"
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.10"
+    ],
+    "id": "math-shop",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Market shopping",
+    "objective": "Pay the right number of coins.",
+    "gameType": "shopping",
+    "params": {},
+    "targetSkills": [
+      "math.money"
+    ],
+    "audio": "Pay for the item with coins."
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.recog.12"
+    ],
+    "id": "math-time",
+    "world": "maths",
+    "subject": "maths",
+    "title": "What time is it?",
+    "objective": "Read o'clock times.",
+    "gameType": "clock",
+    "params": {},
+    "targetSkills": [
+      "math.time"
+    ],
+    "audio": "What time does the clock show?"
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "math.share"
+    ],
+    "id": "math-fractions",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Halves",
+    "objective": "Find half of a group of objects.",
+    "gameType": "sharing",
+    "params": {
+      "fractions": true
+    },
+    "targetSkills": [
+      "math.fractions"
+    ],
+    "audio": "Give half to each child."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "number.compare"
+    ],
+    "id": "math-measure",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Long and short",
+    "objective": "Compare lengths.",
+    "gameType": "measure",
+    "params": {},
+    "targetSkills": [
+      "math.measure"
+    ],
+    "audio": "Which one is longer?"
+  },
+  {
+    "difficulty": 3,
+    "hints": [
+      "replay",
+      "count-aloud",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 6,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "math.add.10",
+      "math.sub.10"
+    ],
+    "id": "math-story",
+    "world": "maths",
+    "subject": "maths",
+    "title": "Story sums",
+    "objective": "Solve everyday word problems.",
+    "gameType": "word-problem",
+    "params": {},
+    "targetSkills": [
+      "math.word-problems"
+    ],
+    "audio": "Listen to the story."
+  },
+  {
+    "difficulty": 2,
+    "hints": [
+      "replay",
+      "audio-cue",
+      "highlight",
+      "demonstrate"
+    ],
+    "questions": 8,
+    "scoring": {
+      "firstTry": 3,
+      "secondTry": 2,
+      "assisted": 1,
+      "stars": [
+        0.5,
+        0.75,
+        0.9
+      ]
+    },
+    "mastery": {
+      "threshold": 0.8,
+      "minIndependent": 4,
+      "minSessions": 2
+    },
+    "accessibility": {
+      "narration": true,
+      "largeTargets": true,
+      "reducedMotionSafe": true
+    },
+    "prerequisites": [
+      "count.5",
+      "letter.upper.s"
+    ],
+    "id": "mixed-mastery",
+    "world": "maths",
+    "subject": "mixed",
+    "title": "Mastery challenge",
+    "objective": "Mixed practice across everything learned so far.",
+    "gameType": "mixed",
+    "params": {},
+    "targetSkills": [],
+    "audio": "A mix of everything!"
+  }
+]

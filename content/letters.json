@@ -1,0 +1,307 @@
+[
+  {
+    "upper": "A",
+    "lower": "a",
+    "name": "A",
+    "vowel": true,
+    "sound": "a",
+    "keyword": "apple",
+    "confusables": [
+      "o",
+      "e"
+    ]
+  },
+  {
+    "upper": "B",
+    "lower": "b",
+    "name": "B",
+    "vowel": false,
+    "sound": "b",
+    "keyword": "ball",
+    "confusables": [
+      "d",
+      "p"
+    ]
+  },
+  {
+    "upper": "C",
+    "lower": "c",
+    "name": "C",
+    "vowel": false,
+    "sound": "k",
+    "keyword": "cat",
+    "confusables": [
+      "e",
+      "o"
+    ]
+  },
+  {
+    "upper": "D",
+    "lower": "d",
+    "name": "D",
+    "vowel": false,
+    "sound": "d",
+    "keyword": "dog",
+    "confusables": [
+      "b",
+      "q"
+    ]
+  },
+  {
+    "upper": "E",
+    "lower": "e",
+    "name": "E",
+    "vowel": true,
+    "sound": "e",
+    "keyword": "egg",
+    "confusables": [
+      "c",
+      "a"
+    ]
+  },
+  {
+    "upper": "F",
+    "lower": "f",
+    "name": "F",
+    "vowel": false,
+    "sound": "f",
+    "keyword": "fish",
+    "confusables": [
+      "t"
+    ]
+  },
+  {
+    "upper": "G",
+    "lower": "g",
+    "name": "G",
+    "vowel": false,
+    "sound": "g",
+    "keyword": "goat",
+    "confusables": [
+      "q",
+      "j"
+    ]
+  },
+  {
+    "upper": "H",
+    "lower": "h",
+    "name": "H",
+    "vowel": false,
+    "sound": "h",
+    "keyword": "hat",
+    "confusables": [
+      "n"
+    ]
+  },
+  {
+    "upper": "I",
+    "lower": "i",
+    "name": "I",
+    "vowel": true,
+    "sound": "i",
+    "keyword": "insect",
+    "confusables": [
+      "l",
+      "j"
+    ]
+  },
+  {
+    "upper": "J",
+    "lower": "j",
+    "name": "J",
+    "vowel": false,
+    "sound": "j",
+    "keyword": "jug",
+    "confusables": [
+      "i",
+      "g"
+    ]
+  },
+  {
+    "upper": "K",
+    "lower": "k",
+    "name": "K",
+    "vowel": false,
+    "sound": "k",
+    "keyword": "kite",
+    "confusables": [
+      "x"
+    ]
+  },
+  {
+    "upper": "L",
+    "lower": "l",
+    "name": "L",
+    "vowel": false,
+    "sound": "l",
+    "keyword": "lemon",
+    "confusables": [
+      "i",
+      "t"
+    ]
+  },
+  {
+    "upper": "M",
+    "lower": "m",
+    "name": "M",
+    "vowel": false,
+    "sound": "m",
+    "keyword": "mango",
+    "confusables": [
+      "n",
+      "w"
+    ]
+  },
+  {
+    "upper": "N",
+    "lower": "n",
+    "name": "N",
+    "vowel": false,
+    "sound": "n",
+    "keyword": "net",
+    "confusables": [
+      "m",
+      "h",
+      "u"
+    ]
+  },
+  {
+    "upper": "O",
+    "lower": "o",
+    "name": "O",
+    "vowel": true,
+    "sound": "o",
+    "keyword": "octopus",
+    "confusables": [
+      "c",
+      "a"
+    ]
+  },
+  {
+    "upper": "P",
+    "lower": "p",
+    "name": "P",
+    "vowel": false,
+    "sound": "p",
+    "keyword": "pig",
+    "confusables": [
+      "q",
+      "b"
+    ]
+  },
+  {
+    "upper": "Q",
+    "lower": "q",
+    "name": "Q",
+    "vowel": false,
+    "sound": "kw",
+    "keyword": "queen",
+    "confusables": [
+      "p",
+      "g"
+    ]
+  },
+  {
+    "upper": "R",
+    "lower": "r",
+    "name": "R",
+    "vowel": false,
+    "sound": "r",
+    "keyword": "ring",
+    "confusables": [
+      "n"
+    ]
+  },
+  {
+    "upper": "S",
+    "lower": "s",
+    "name": "S",
+    "vowel": false,
+    "sound": "s",
+    "keyword": "sun",
+    "confusables": [
+      "z"
+    ]
+  },
+  {
+    "upper": "T",
+    "lower": "t",
+    "name": "T",
+    "vowel": false,
+    "sound": "t",
+    "keyword": "tree",
+    "confusables": [
+      "f",
+      "l"
+    ]
+  },
+  {
+    "upper": "U",
+    "lower": "u",
+    "name": "U",
+    "vowel": true,
+    "sound": "u",
+    "keyword": "umbrella",
+    "confusables": [
+      "n",
+      "v"
+    ]
+  },
+  {
+    "upper": "V",
+    "lower": "v",
+    "name": "V",
+    "vowel": false,
+    "sound": "v",
+    "keyword": "van",
+    "confusables": [
+      "u",
+      "w"
+    ]
+  },
+  {
+    "upper": "W",
+    "lower": "w",
+    "name": "W",
+    "vowel": false,
+    "sound": "w",
+    "keyword": "web",
+    "confusables": [
+      "m",
+      "v"
+    ]
+  },
+  {
+    "upper": "X",
+    "lower": "x",
+    "name": "X",
+    "vowel": false,
+    "sound": "ks",
+    "keyword": "box",
+    "confusables": [
+      "k"
+    ]
+  },
+  {
+    "upper": "Y",
+    "lower": "y",
+    "name": "Y",
+    "vowel": false,
+    "sound": "y",
+    "keyword": "yam",
+    "confusables": [
+      "v"
+    ]
+  },
+  {
+    "upper": "Z",
+    "lower": "z",
+    "name": "Z",
+    "vowel": false,
+    "sound": "z",
+    "keyword": "zebra",
+    "confusables": [
+      "s"
+    ]
+  }
+]
